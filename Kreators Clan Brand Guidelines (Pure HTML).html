@@ -204,6 +204,9 @@
 <style>
 .hv1:hover{background:#FFD21C !important;color:#111 !important;border-color:#FFD21C !important}
 .hv2:hover{background:#111 !important;color:#fff !important}
+.kc-wipe{position:absolute;top:0;bottom:0;left:100%;width:300%;display:grid;grid-template-columns:1fr 1fr 1fr;animation:kcwipe 3.2s steps(24) infinite}
+@keyframes kcwipe{0%,12%{left:100%}45%,62%{left:-100%}95%,100%{left:-300%}}
+@media (prefers-reduced-motion:reduce){.kc-wipe{animation:none}}
 .hv3:hover{box-shadow:5px 5px 0 #111 !important;transform:translate(-2px,-2px) !important}
 </style>
 </head>
@@ -241,7 +244,7 @@
       <div style="font-size:20px;font-weight:500;max-width:460px;line-height:1.4;text-wrap:pretty">A creator-first platform connecting people, brands and opportunities. This book defines how Kreators Clan looks, sounds and shows up — everywhere.</div>
     </div>
     <div style="background:#FFD21C;display:flex;align-items:center;justify-content:center;padding:40px;position:relative;overflow:hidden">
-      <div style="position:absolute;left:0;bottom:0;width:62%;aspect-ratio:1;background:url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat;opacity:.9"></div>
+      <div style="position:absolute;left:0;bottom:0;width:38%;aspect-ratio:1;background:url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat;opacity:.18"></div>
       <img src="assets/kc-logo.png" alt="Kreators Clan mark" style="width:78%;max-width:420px;display:block;position:relative">
     </div>
   </div>
@@ -446,12 +449,12 @@
       </div>
     </div>
     <div style="padding:24px">
-      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:18px">HALFTONE DOTS</div>
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:18px">HALFTONE DOTS — OCCASIONAL</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
-        <div style="aspect-ratio:1;background:#FFD21C url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat;border:3px solid #111"></div>
-        <div style="aspect-ratio:1;background:#111 url('assets/kc-halftone-pink.svg') left bottom/100% 100% no-repeat;border:3px solid #111"></div>
+        <div><div style="aspect-ratio:1;background:#FFD21C;border:3px solid #111;position:relative;overflow:hidden"><div style="position:absolute;left:0;bottom:0;width:60%;aspect-ratio:1;background:url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat;opacity:.2"></div></div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;margin-top:6px">STATIC · SUBTLE</div></div>
+        <div><div style="aspect-ratio:1;background:#FFD21C;border:3px solid #111;position:relative;overflow:hidden"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:15px">SHOT A</div><div class="kc-wipe"><div style="background:url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat;transform:scaleX(-1)"></div><div style="background:#111;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:15px;color:#FFD21C">SHOT B</div><div style="background:url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat"></div></div></div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;margin-top:6px">VIDEO · TRANSITION</div></div>
       </div>
-      <div style="font-size:12px;line-height:1.5;margin-top:16px">A maximalist accent, used sparingly: one patch per layout, fading out from a corner or edge. Ink on Yellow or Paper; Pink or Yellow on Ink. Never behind body copy or over faces.</div>
+      <div style="font-size:12px;line-height:1.5;margin-top:16px">Not a default. On static work it's an occasional, subtle accent: one small patch at ~15–25% opacity, tucked into a corner, never behind copy or faces. Its real home is motion: a dot wipe between shots (8–12 frames) or a dot dissolve into the end card.</div>
     </div>
   </div>
 
@@ -493,7 +496,6 @@
     <div style="padding:24px;border-right:2px solid #111;display:flex;flex-direction:column;gap:14px">
       <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">ON A COLOUR BLOCK</div>
       <div style="position:relative;aspect-ratio:4/3;background:#FF3F86;border:3px solid #111;overflow:hidden">
-        <div style="position:absolute;left:0;bottom:0;width:55%;aspect-ratio:1;background:url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat"></div>
         <div style="position:absolute;right:-10px;bottom:-14px;width:70%;height:82%;border:3px solid #111;transform:rotate(-4deg);background:#111">
           <img src="assets/photos/kc-photo-vlogger.jpg" alt="Creator vlogging with a phone rig on a heritage street" style="width:100%;height:100%;object-fit:cover;object-position:70% center;display:block">
         </div>
@@ -544,7 +546,6 @@
     <div style="padding:24px;border-right:2px solid #111;display:flex;flex-direction:column;gap:12px">
       <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">CAMPAIGN GRAPHIC</div>
       <div style="aspect-ratio:1;background:#fff;border:3px solid #111;position:relative;overflow:hidden">
-        <div style="position:absolute;right:0;top:0;width:38%;aspect-ratio:1;background:url('assets/kc-halftone-pink.svg') left bottom/100% 100% no-repeat;transform:scaleY(-1) scaleX(-1)"></div>
         <div style="position:absolute;right:-20px;bottom:-20px;width:55%;height:70%;background:#00C875;border:3px solid #111;transform:rotate(-6deg)"></div>
         <div style="position:absolute;left:16px;top:18px;font-family:'Archivo Black',sans-serif;font-size:clamp(22px,2.6vw,34px);line-height:.92;z-index:1">MORE<br>CREATORS.<br>BIGGER<br>PAYOUTS.</div>
         <div style="position:absolute;left:16px;bottom:18px;background:#FF3F86;border:3px solid #111;padding:6px 10px;font-family:'Space Mono',monospace;font-size:12px;font-weight:700">₹15 PER POST</div>

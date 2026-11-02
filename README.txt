@@ -14,8 +14,9 @@ ASSETS (assets/)
   kc-wordmark-2.png      Horizontal wordmark, full colour
   kc-logo.png            Brand mark / app icon source
   kc-halftone-ink.svg    Halftone dot accent (also -pink, -yellow).
-                         Maximalist accent: one patch per layout, fading
-                         from a corner or edge. Never behind body copy.
+                         Occasional, never default. Static work: subtle,
+                         one small patch at ~15-25% opacity in a corner.
+                         Main use is motion: dot wipe between shots.
 
 PHOTOS (assets/photos/) — reference imagery for section 05 Photography
   Free under the Unsplash License (unsplash.com/license).
