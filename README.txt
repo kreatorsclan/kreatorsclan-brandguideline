@@ -1,6 +1,11 @@
 KREATORS CLAN — BRAND KIT v1.0 / 2026
 
-Open "Kreators Clan Brand Guidelines.html" in any browser (works offline).
+Open "Kreators Clan Brand Guidelines.html" in any browser (works offline,
+single self-contained file).
+
+EDITING
+  Edit "Kreators Clan Brand Guidelines (Pure HTML).html" (links to assets/),
+  then rebuild the self-contained copy:  python3 build-standalone.py
 
 ASSETS (assets/)
   kc-stacked-color.png   Primary stacked logo, full colour
@@ -8,6 +13,9 @@ ASSETS (assets/)
   kc-stacked-white.png   Reversed (white, for dark backgrounds)
   kc-wordmark-2.png      Horizontal wordmark, full colour
   kc-logo.png            Brand mark / app icon source
+  kc-halftone-ink.svg    Halftone dot accent (also -pink, -yellow).
+                         Maximalist accent: one patch per layout, fading
+                         from a corner or edge. Never behind body copy.
 
 PHOTOS (assets/photos/) — reference imagery for section 05 Photography
   Free under the Unsplash License (unsplash.com/license).
