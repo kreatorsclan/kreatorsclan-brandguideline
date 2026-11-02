@@ -9,6 +9,15 @@ ASSETS (assets/)
   kc-wordmark-2.png      Horizontal wordmark, full colour
   kc-logo.png            Brand mark / app icon source
 
+PHOTOS (assets/photos/) — reference imagery for section 05 Photography
+  Free under the Unsplash License (unsplash.com/license).
+  kc-photo-gimbal.jpg    Sudhakar Chandra   unsplash.com/photos/TcoDBN8CUWA
+  kc-photo-vlogger.jpg   Aejaz Memon        unsplash.com/photos/4Va7749L8TQ
+  kc-photo-selfie.jpg    ling hua           unsplash.com/photos/cLCtjEogSV8
+  kc-photo-food.jpg      Joyanto Joy        unsplash.com/photos/UpvqupPhPeY
+  kc-photo-clan.jpg      Sanket Mishra      unsplash.com/photos/GcTyAog4f-I
+  kc-photo-product.jpg   Nasim Keshmiri     unsplash.com/photos/rNVeliXw2ak
+
 COLOURS
   Kreators Yellow  #FFD21C  RGB 255 210 28   CMYK 0 18 89 0
   Clan Pink        #FF3F86  RGB 255 63 134   CMYK 0 75 47 0
