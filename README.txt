@@ -8,15 +8,23 @@ EDITING
   then rebuild the self-contained copy:  python3 build-standalone.py
 
 ASSETS (assets/)
-  kc-stacked-color.png   Primary stacked logo, full colour
-  kc-stacked-black.png   Monochrome (black)
-  kc-stacked-white.png   Reversed (white, for dark backgrounds)
-  kc-wordmark-2.png      Horizontal wordmark, full colour
-  kc-logo.png            Brand mark / app icon source
   kc-halftone-ink.svg    Halftone dot accent (also -pink, -yellow).
                          Occasional, never default. Static work: subtle,
                          one small patch at ~15-25% opacity in a corner.
                          Main use is motion: dot wipe between shots.
+
+LOGO SVGs (assets/logos/) — pure vector, text outlined (no fonts needed),
+transparent background. Use these for print, web and video.
+  wordmark/kc-wordmark-{color,black,white}.svg   Horizontal wordmark
+  stacked/kc-stacked-{color,black,white}.svg     Primary stacked logo
+  mark/kc-mark-{color,black,white}.svg           Brand mark (3 bricks)
+  app-icon/kc-app-icon.svg                       Mark on yellow tile, 1024
+  color = full colour · black = monochrome · white = reversed (dark bg)
+
+  PNG exports of every logo sit next to the SVGs in png/ subfolders,
+  transparent background, rendered from the SVGs:
+  <lockup>/png/kc-<lockup>-<variant>-{1024,2048,4096}w.png   (width in px)
+  app-icon/png/kc-app-icon-{1024,512,192,180,32}.png        (square)
 
 PHOTOS (assets/photos/) — reference imagery for section 05 Photography
   Free under the Unsplash License (unsplash.com/license).
