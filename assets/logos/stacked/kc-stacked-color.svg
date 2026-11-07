@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="138.0 103.7 1283.0 826.5" width="1283" height="826" role="img" aria-labelledby="title desc">
   <title id="title">Kreators Clan — stacked logo</title>
-  <desc id="desc">Kreators Clan primary stacked logo, full colour.</desc>
+  <desc id="desc">Kreators Clan primary stacked logo, full colour, for light backgrounds (ink bursts).</desc>
   <g id="stacked">
-    <g id="bursts" stroke="#FFFFFF" stroke-width="25" stroke-linecap="round" fill="none">
+    <g id="bursts" stroke="#111111" stroke-width="25" stroke-linecap="round" fill="none">
       <line x1="1367" y1="312" x2="1330" y2="376"/>
       <line x1="1400" y1="399" x2="1347" y2="430"/>
       <line x1="214" y1="646" x2="159" y2="601"/>

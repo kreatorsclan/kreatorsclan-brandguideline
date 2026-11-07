@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title desc">
+  <title id="title">Kreators Clan — maskable app icon</title>
+  <desc id="desc">Kreators Clan brand mark on a full-bleed Kreators Yellow square. No corners baked in: the OS applies its own mask. The mark sits inside the central 80% safe circle.</desc>
+  <rect id="bleed" width="1024" height="1024" fill="#FFD21C"/>
+  <g transform="translate(178.73 230.60) scale(0.4802)">
+  <g id="mark">
+    <g id="bursts" stroke="#111111" stroke-width="32" stroke-linecap="round" fill="none">
+      <line x1="1195" y1="370" x2="1250" y2="282"/>
+      <line x1="1225" y1="432" x2="1320" y2="378"/>
+      <line x1="118" y1="712" x2="185" y2="780"/>
+      <line x1="68" y1="820" x2="165" y2="833"/>
+      <line x1="155" y1="930" x2="192" y2="880"/>
+    </g>
+    <g id="silhouette" fill="#111111" stroke="#111111" stroke-width="80" stroke-linejoin="round">
+      <polygon id="platform" points="296,900 296,1010 345,1036 1203,941 1198,880"/>
+      <polygon points="271,828 1043,681 1058,891 293,1011"/>
+      <polygon points="1086,691 1190,763 1203,941 1098,901"/>
+      <polygon points="250,553 1018,398 1028,613 270,745"/>
+      <polygon points="1063,418 1158,503 1166,685 1073,625"/>
+      <polygon points="303,311 963,136 986,328 333,481"/>
+      <polygon points="1013,156 1088,229 1108,403 1031,336"/>
+    </g>
+    <g id="package-blue" stroke-linejoin="round">
+      <polygon id="package-blue-front" points="271,828 1043,681 1058,891 293,1011" fill="#0F5FE0" stroke="#0F5FE0" stroke-width="8"/>
+      <polygon points="293,1011 271,828 1043,681 1031.1,696.5 285.4,838.5 304.3,996.1" fill="#3F8CFF" stroke="#3F8CFF" stroke-width="8"/>
+      <polygon points="285.4,838.5 1031.1,696.5 1044.2,880 304.3,996.1" fill="#1A73F5"/>
+      <polygon id="package-blue-side" points="1086,691 1190,763 1203,941 1098,901" fill="#0A5FF0" stroke="#0A5FF0" stroke-width="8"/>
+      <polygon points="1150.5,735.6 1190,763 1203,941 1163.1,925.8" fill="#0045BB"/>
+    </g>
+    <g id="package-pink" stroke-linejoin="round">
+      <polygon id="package-pink-front" points="250,553 1018,398 1028,613 270,745" fill="#EC2C74" stroke="#EC2C74" stroke-width="8"/>
+      <polygon points="270,745 250,553 1018,398 1005.7,413.7 264.2,563.4 281.5,729.8" fill="#FF5C9A" stroke="#FF5C9A" stroke-width="8"/>
+      <polygon points="264.2,563.4 1005.7,413.7 1014.5,602.2 281.5,729.8" fill="#FF3F86"/>
+      <polygon id="package-pink-side" points="1063,418 1158,503 1166,685 1073,625" fill="#F72C74" stroke="#F72C74" stroke-width="8"/>
+      <polygon points="1121.9,470.7 1158,503 1166,685 1130.7,662.2" fill="#DC1258"/>
+    </g>
+    <g id="package-yellow" stroke-linejoin="round">
+      <polygon id="package-yellow-front" points="303,311 963,136 986,328 333,481" fill="#EDB900" stroke="#EDB900" stroke-width="8"/>
+      <polygon points="333,481 303,311 963,136 951.9,152.4 317.9,320.5 343.4,465.2" fill="#FFE13A" stroke="#FFE13A" stroke-width="8"/>
+      <polygon points="317.9,320.5 951.9,152.4 971.7,318 343.4,465.2" fill="#FFD21C"/>
+      <polygon id="package-yellow-side" points="1013,156 1088,229 1108,403 1031,336" fill="#F7C600" stroke="#F7C600" stroke-width="8"/>
+      <polygon points="1059.5,201.3 1088,229 1108,403 1078.7,377.5" fill="#D9A400"/>
+    </g>
+  </g>
+  </g>
+</svg>

@@ -204,9 +204,8 @@
 <style>
 .hv1:hover{background:#FFD21C !important;color:#111 !important;border-color:#FFD21C !important}
 .hv2:hover{background:#111 !important;color:#fff !important}
-.kc-wipe{position:absolute;top:0;bottom:0;left:100%;width:300%;display:grid;grid-template-columns:1fr 1fr 1fr;animation:kcwipe 3.2s steps(24) infinite}
-@keyframes kcwipe{0%,12%{left:100%}45%,62%{left:-100%}95%,100%{left:-300%}}
-@media (prefers-reduced-motion:reduce){.kc-wipe{animation:none}}
+@media (min-width:640px){.kc-tr-wide{grid-column:span 2}}
+.kc-2x2{grid-template-columns:1fr 1fr}@media (max-width:560px){.kc-2x2{grid-template-columns:1fr}.kc-2x2>div{border-right:0 !important;border-bottom:2px solid #111}}
 .hv3:hover{box-shadow:5px 5px 0 #111 !important;transform:translate(-2px,-2px) !important}
 </style>
 </head>
@@ -226,14 +225,18 @@
 
   <!-- SECTION NAV -->
   <div style="position:sticky;top:0;z-index:20;background:#111;display:flex;gap:6px;padding:10px 28px;overflow-x:auto;border-bottom:2px solid #111">
+    <a href="#s00" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">00 CORE</a>
     <a href="#s01" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">01 LOGO</a>
     <a href="#s02" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">02 COLOUR</a>
     <a href="#s03" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">03 TYPE</a>
     <a href="#s04" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">04 ELEMENTS</a>
     <a href="#s05" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">05 PHOTOGRAPHY</a>
     <a href="#s06" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">06 USAGE</a>
-    <a href="#s07" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">07 VOICE &amp; VALUES</a>
-    <a href="#s09" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">09 DOWNLOADS</a>
+    <a href="#s07" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">07 VOICE</a>
+    <a href="#s08" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">08 VALUES</a>
+    <a href="#s09" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">09 MOTION</a>
+    <a href="#s10" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">10 INTERFACE</a>
+    <a href="#s11" style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;padding:6px 10px;border:2px solid #fff;white-space:nowrap" class="hv1">11 DOWNLOADS</a>
   </div>
 
   <!-- COVER -->
@@ -249,6 +252,140 @@
     </div>
   </div>
 
+  <!-- 00 BRAND CORE -->
+  <div id="s00" style="scroll-margin-top:60px;display:flex;align-items:center;gap:28px;padding:22px 28px;border-bottom:2px solid #111;flex-wrap:wrap">
+    <div style="background:#FFD21C;border:2px solid #111;font-family:'Archivo Black',sans-serif;font-size:28px;padding:6px 14px">00</div>
+    <div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(26px,3.2vw,40px);line-height:1;text-transform:uppercase">BRAND CORE</div>
+      <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;margin-top:4px">DESIGN LANGUAGE · ARCHETYPE</div>
+    </div>
+    <div style="flex:1"></div>
+    <div style="font-size:16px;font-weight:500;max-width:440px;border-left:2px solid #111;padding-left:24px">Every page of this book comes back to two decisions: how we look (maximalist brutalism) and who we are (the Everyman, with a Jester streak).</div>
+  </div>
+
+  <!-- the why -->
+  <div style="padding:16px 28px;border-bottom:2px solid #111;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">THE WHY — IN PLAIN WORDS</div><div style="font-size:14px;font-weight:500">Five questions everyone asks, answered in about a minute.</div></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-right:-2px;margin-bottom:-2px;border-bottom:2px solid #111;overflow:hidden">
+    <div style="padding:26px 24px;border-right:2px solid #111;border-bottom:2px solid #111;background:#FFD21C;color:#111;display:flex;flex-direction:column;gap:12px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">01 / THE NAME</div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:24px;line-height:1.05;text-transform:uppercase">Why "Kreators Clan"?</div>
+      <div style="font-size:14px;line-height:1.55;display:flex;flex-direction:column;gap:8px"><p style="margin:0"><b>Kreators</b> are the people we exist for: anyone who posts, from a first reel to a full-time page. The <b>K</b> gives us a spelling of our own. It stands out in a search bar and hits harder when you say it.</p><p style="margin:0"><b>Clan</b>, because we don't have "users" or a "network". A clan is your people: they show up for you, and you show up for them.</p><p style="margin:0">Put together, it means creators who stick together.</p></div>
+    </div>
+    <div style="padding:26px 24px;border-right:2px solid #111;border-bottom:2px solid #111;background:#FF3F86;color:#111;display:flex;flex-direction:column;gap:12px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">02 / MAXIMALISM</div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:24px;line-height:1.05;text-transform:uppercase">Why so loud?</div>
+      <div style="font-size:14px;line-height:1.55;display:flex;flex-direction:column;gap:8px"><p style="margin:0">We live in the feed, and the feed is loud. Quiet, polite design gets scrolled past in under a second.</p><p style="margin:0">Clashing colours, huge type, stickers and layers make sure we get seen. It also looks like our creators: busy, a bit messy, full of energy.</p><p style="margin:0">This is the Jester in us, the part that gets <b>noticed</b>.</p></div>
+    </div>
+    <div style="padding:26px 24px;border-right:2px solid #111;border-bottom:2px solid #111;background:#111;color:#F4F4F0;display:flex;flex-direction:column;gap:12px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">03 / BRUTALISM</div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:24px;line-height:1.05;text-transform:uppercase">Why so raw?</div>
+      <div style="font-size:14px;line-height:1.55;display:flex;flex-direction:column;gap:8px"><p style="margin:0">Loud on its own turns into noise, and around money noise can look like a scam. So we show the bones: thick lines, a visible grid, plain facts and no gloss.</p><p style="margin:0">It says that what you see is what you get. It's also cheap and tough: it works on a phone, on a photocopier and on a wall.</p><p style="margin:0">This is the Everyman in us, the part that gets <b>trusted</b>.</p></div>
+    </div>
+    <div style="padding:26px 24px;border-right:2px solid #111;border-bottom:2px solid #111;background:#fff;color:#111;display:flex;flex-direction:column;gap:12px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">04 / THE LOGO</div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:24px;line-height:1.05;text-transform:uppercase">Why two tilted stickers?</div>
+      <div style="background:#F4F4F0;border:2px solid #111;padding:12px;display:flex;justify-content:center"><img src="assets/logos/stacked/kc-stacked-color.svg" alt="Stacked logo" style="width:78%;display:block"></div>
+      <div style="font-size:14px;line-height:1.55;display:flex;flex-direction:column;gap:8px"><p style="margin:0">They look like stickers slapped on a laptop or a wall, the way creators mark their stuff. They're tilted because nothing about us is stiff or corporate.</p><p style="margin:0"><b>KREATORS</b> sits on top and bigger, because creators come first. <b>CLAN</b> sits underneath, holding them up. Yellow and pink are our two loudest colours. The tall, heavy, condensed letters stay punchy and readable even as a tiny thumbnail. The thick black outline is brutalism holding it all together.</p></div>
+    </div>
+    <div style="padding:26px 24px;border-right:2px solid #111;border-bottom:2px solid #111;background:#1A73F5;color:#fff;display:flex;flex-direction:column;gap:12px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">05 / MARK + APP ICON</div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:24px;line-height:1.05;text-transform:uppercase">Why stacked packages?</div>
+      <div style="display:flex;gap:12px;align-items:center"><img src="assets/logos/app-icon/kc-app-icon.svg" alt="App icon" style="width:84px;display:block"><img src="assets/logos/app-icon/kc-app-icon.svg" alt="" style="width:40px;display:block"><img src="assets/logos/app-icon/kc-app-icon.svg" alt="" style="width:24px;display:block"></div>
+      <div style="font-size:14px;line-height:1.55;display:flex;flex-direction:column;gap:8px"><p style="margin:0">They're collab packages: the box a brand sends when it wants to work with you. Every package is an opportunity arriving at your door.</p><p style="margin:0">Stacked up, they're collabs piling up, which is what every creator wants. And unboxing is something creators already film, so the mark speaks their language.</p><p style="margin:0"><b>Paid work, not freebies.</b> A Kreators Clan package always means a collab that pays, never "free product for exposure".</p><p style="margin:0">The app icon is just the packages on a tile, with no words, so it works as a small square on a home screen.</p></div>
+    </div>
+  </div>
+
+  <!-- design language -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));border-bottom:2px solid #111">
+    <div style="padding:32px 28px;border-right:2px solid #111;background:#111;color:#F4F4F0;display:flex;flex-direction:column;gap:22px;justify-content:space-between">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;color:#FFD21C">DESIGN LANGUAGE</div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(40px,5.4vw,76px);line-height:.9;text-transform:uppercase;letter-spacing:-.02em">MAXIMAL<br>ENERGY.<br><span style="background:#FFD21C;color:#111;padding:0 10px;border:4px solid #F4F4F0;display:inline-block;transform:rotate(-2deg);margin:6px 0">BRUTAL</span><br>HONESTY.</div>
+      <div style="font-size:15px;line-height:1.5;max-width:440px">Maximalist brutalism: loud in colour, type and energy, raw and honest in structure. Two styles that both refuse to be polite, used together on purpose.</div>
+    </div>
+    <div class="kc-2x2" style="display:grid">
+      <div style="padding:24px;border-right:2px solid #111;border-bottom:2px solid #111;background:#FF3F86">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:10px">MAXIMALISM = THE ENERGY</div>
+        <div style="font-family:'Archivo Black',sans-serif;font-size:24px;line-height:1">MORE IS MORE.</div>
+        <ul style="font-size:13px;line-height:1.55;margin:12px 0 0;padding-left:18px">
+          <li>Several brand colours clash in one frame</li>
+          <li>Stickers, blocks, packages and type layered and overlapping</li>
+          <li>Dense, busy, collage-like compositions</li>
+          <li>Oversized display type that crops off the edge</li>
+          <li>Torn-paper cutouts and halftone print texture</li>
+        </ul>
+      </div>
+      <div style="padding:24px;border-bottom:2px solid #111;background:#fff">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:10px">BRUTALISM = THE STRUCTURE</div>
+        <div style="font-family:'Archivo Black',sans-serif;font-size:24px;line-height:1">SHOW THE BONES.</div>
+        <ul style="font-size:13px;line-height:1.55;margin:12px 0 0;padding-left:18px">
+          <li>Visible grid with 2–3px ink rules</li>
+          <li>Hard offset shadows and square corners</li>
+          <li>Flat colour: no gradients, blur or glass</li>
+          <li>Space Mono labels, like a spec sheet</li>
+          <li>Raw cuts and stepped motion, nothing silky</li>
+        </ul>
+      </div>
+      <div style="padding:24px;border-right:2px solid #111;background:#FFD21C">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:10px">THE RULE</div>
+        <div style="font-size:14px;font-weight:600;line-height:1.45">Be maximal in colour, type and energy. Be brutal in structure and honesty. When a layout gets loud, the grid holds it together. When it gets plain, add a sticker, a block or a tear.</div>
+      </div>
+      <div style="padding:24px;background:#F4F4F0">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:10px">THE 3-SECOND TEST</div>
+        <div style="font-size:13px;line-height:1.6"><b>1.</b> Is it louder than the feed around it?<br><b>2.</b> Can you see the structure (lines, blocks, grid)?<br><b>3.</b> Would it work photocopied and taped to a wall?<br>Three yeses means it's Kreators Clan.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- archetype -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));border-bottom:2px solid #111">
+    <div style="padding:24px 28px;border-right:2px solid #111">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:16px">BRAND ARCHETYPE — THE 12 (MARK &amp; PEARSON)</div>
+      <div style="display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));border:2px solid #111;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.04em">
+        <div style="padding:8px;border-right:2px solid #111;border-bottom:2px solid #111;background:#111;color:#fff">INDEPENDENCE</div><div style="padding:8px;border-right:2px solid #111;border-bottom:2px solid #111">INNOCENT</div><div style="padding:8px;border-right:2px solid #111;border-bottom:2px solid #111">EXPLORER</div><div style="padding:8px;border-bottom:2px solid #111">SAGE</div>
+        <div style="padding:8px;border-right:2px solid #111;border-bottom:2px solid #111;background:#111;color:#fff">MASTERY</div><div style="padding:8px;border-right:2px solid #111;border-bottom:2px solid #111">HERO</div><div style="padding:8px;border-right:2px solid #111;border-bottom:2px solid #111">OUTLAW</div><div style="padding:8px;border-bottom:2px solid #111">MAGICIAN</div>
+        <div style="padding:8px;border-right:2px solid #111;border-bottom:2px solid #111;background:#111;color:#FFD21C">BELONGING ◀</div><div style="padding:8px;border-right:2px solid #111;border-bottom:2px solid #111;background:#FFD21C;font-family:'Archivo Black',sans-serif;font-size:12px">EVERYMAN ●</div><div style="padding:8px;border-right:2px solid #111;border-bottom:2px solid #111">LOVER</div><div style="padding:8px;border-bottom:2px solid #111;background:#FF3F86;font-family:'Archivo Black',sans-serif;font-size:12px">JESTER ○</div>
+        <div style="padding:8px;border-right:2px solid #111;background:#111;color:#fff">STRUCTURE</div><div style="padding:8px;border-right:2px solid #111">CAREGIVER</div><div style="padding:8px;border-right:2px solid #111;text-decoration:line-through">CREATOR</div><div style="padding:8px">RULER</div>
+      </div>
+      <div style="font-size:12px;line-height:1.55;margin-top:14px">● primary &nbsp; ○ secondary. Both sit in the <b>belonging</b> family, so they pull the same way: connection first. That's the Clan.</div>
+      <div style="margin-top:18px;border:2px solid #111;background:#fff;padding:14px">
+        <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:6px">WHY NOT THE CREATOR?</div>
+        <div style="font-size:13px;line-height:1.5">Our users are the creators. They're the heroes, and we're the crew around them. The Creator archetype also belongs to tools (Lego, Adobe, Canva), and it sits in the structure family, which is the opposite of what we stand for. We serve the Creator. We don't play one.</div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column">
+      <div style="padding:24px 28px;border-bottom:2px solid #111;background:#FFD21C">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">PRIMARY · 70%</div><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700">LEADS EVERY DECISION</div></div>
+        <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(28px,3vw,40px);line-height:1;margin-top:8px">THE EVERYMAN</div>
+        <div style="font-family:'Archivo Black',sans-serif;font-size:15px;margin-top:2px">"THE CLAN-MATE"</div>
+        <div style="height:12px;border:2px solid #111;background:#fff;margin:14px 0"><div style="width:70%;height:100%;background:#111"></div></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;font-size:13px;line-height:1.45">
+          <div><b>Desire:</b> to belong, no pretence.</div><div><b>Fear:</b> being left out, or looking fake.</div>
+          <div><b>Gift:</b> honesty, access, fairness.</div><div><b>Shows up as:</b> real numbers, real people, any creator of any size.</div>
+        </div>
+      </div>
+      <div style="padding:24px 28px;border-bottom:2px solid #111;background:#FF3F86">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">SECONDARY · 30%</div><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700">ADDS THE VOLUME</div></div>
+        <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(28px,3vw,40px);line-height:1;margin-top:8px">THE JESTER</div>
+        <div style="font-family:'Archivo Black',sans-serif;font-size:15px;margin-top:2px">"THE SPARK"</div>
+        <div style="height:12px;border:2px solid #111;background:#fff;margin:14px 0"><div style="width:30%;height:100%;background:#111"></div></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;font-size:13px;line-height:1.45">
+          <div><b>Desire:</b> to enjoy it, right now.</div><div><b>Fear:</b> being boring.</div>
+          <div><b>Gift:</b> play, surprise, nerve.</div><div><b>Shows up as:</b> stickers, clashing colour, punchy cuts, jokes in the copy.</div>
+        </div>
+      </div>
+      <div style="padding:20px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap">
+        <div style="background:#111;color:#FFD21C;border:3px solid #111;box-shadow:4px 4px 0 #FF3F86;padding:10px 14px;font-family:'Archivo Black',sans-serif;font-size:20px;line-height:.95;transform:rotate(-3deg)">ONE OF US.<br>JUST LOUDER.</div>
+        <div style="font-size:13px;line-height:1.5;flex:1;min-width:200px">The brand mantra. The Everyman makes us trusted. The Jester makes us noticed. Brutalism is the Everyman's honesty made visible. Maximalism is the Jester's volume.</div>
+      </div>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-bottom:2px solid #111">
+    <div style="padding:22px 24px;border-right:2px solid #111"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px">IN THE LOOK</div><div style="font-size:13px;line-height:1.5">Everyman: real photos, local places, a plain visible grid. Jester: tilted stickers, colour clashes, torn-paper cutouts.</div></div>
+    <div style="padding:22px 24px;border-right:2px solid #111"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px">IN THE VOICE</div><div style="font-size:13px;line-height:1.5">Everyman: "Post it. Get paid ₹15. Done." Jester: one cheeky line per piece, never more. See 07.</div></div>
+    <div style="padding:22px 24px;border-right:2px solid #111"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px">IN MOTION</div><div style="font-size:13px;line-height:1.5">Everyman: hard cuts, nothing hidden. Jester: halftone masks, sticker slaps, package drops. See 09.</div></div>
+    <div style="padding:22px 24px;background:#111;color:#F4F4F0"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px;color:#FF3F86">GUARDRAILS</div><div style="font-size:13px;line-height:1.5">If the Everyman goes too far, we turn bland. If the Jester goes too far, we look unserious. <b style="color:#FFD21C">Joke about anything except money.</b> Payouts, rates and deadlines are always stated plainly.</div></div>
+  </div>
+
   <!-- 01 LOGO -->
   <div id="s01" style="scroll-margin-top:60px;display:flex;align-items:center;gap:28px;padding:22px 28px;border-bottom:2px solid #111;flex-wrap:wrap">
     <div style="background:#FFD21C;border:2px solid #111;font-family:'Archivo Black',sans-serif;font-size:28px;padding:6px 14px">01</div>
@@ -262,7 +399,9 @@
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));border-bottom:2px solid #111">
     <div style="padding:24px;border-right:2px solid #111;display:flex;flex-direction:column;gap:12px">
       <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">PRIMARY LOGO — STACKED</div>
-      <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:300px;background:#fff;border:2px solid #111"><img src="assets/logos/stacked/kc-stacked-color.svg" alt="Stacked logo" style="width:88%;display:block"></div>
+      <div style="font-size:12px;line-height:1.45">Two colour files. <b>kc-stacked-color</b> has ink bursts, for Paper, white and light backgrounds. <b>kc-stacked-color-ondark</b> has white bursts, for ink, dark colour and photos. Same rule for the mark (<b>kc-mark-color-ondark</b>).</div>
+      <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:240px;background:#fff;border:2px solid #111"><img src="assets/logos/stacked/kc-stacked-color.svg" alt="Stacked logo, light backgrounds" style="width:88%;display:block"></div>
+      <div style="display:flex;align-items:center;justify-content:center;min-height:150px;background:#111;border:2px solid #111"><img src="assets/logos/stacked/kc-stacked-color-ondark.svg" alt="Stacked logo, dark backgrounds" style="width:62%;display:block"></div>
     </div>
     <div style="display:flex;flex-direction:column;border-right:2px solid #111">
       <div style="padding:24px;border-bottom:2px solid #111;display:flex;flex-direction:column;gap:12px">
@@ -283,9 +422,12 @@
     <div style="display:flex;flex-direction:column">
       <div style="padding:24px;border-bottom:2px solid #111;display:flex;flex-direction:column;gap:12px">
         <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">BRAND MARK / APP ICON</div>
+        <div style="font-size:12px;line-height:1.45">Three clean, flat collab packages. The app icon sits on a Kreators Yellow tile; the ink outline keeps all three packages readable at 32px. The rounded tile is for places that show the file as-is (web, docs, stores that don't mask). Android and PWAs get <b>kc-app-icon-maskable</b>: a full-bleed yellow square with no corners, mark inside the 80% safe circle, so the OS mask never leaves black corners. Browsers get <b>kc-favicon.ico</b> (16/32/48).</div>
         <div style="display:flex;gap:16px;align-items:flex-end">
-          <div style="width:110px;height:110px;background:#FFD21C;border:3px solid #111;border-radius:24px;box-shadow:5px 5px 0 #111;display:flex;align-items:center;justify-content:center"><img src="assets/logos/mark/kc-mark-color.svg" alt="App icon" style="width:78%;display:block"></div>
-          <div style="width:56px;height:56px;background:#fff;border:3px solid #111;border-radius:12px;display:flex;align-items:center;justify-content:center"><img src="assets/logos/mark/kc-mark-color.svg" alt="App icon small" style="width:80%;display:block"></div>
+          <img src="assets/logos/app-icon/kc-app-icon.svg" alt="App icon" style="width:110px;display:block;filter:drop-shadow(5px 5px 0 #FF3F86)">
+          <img src="assets/logos/app-icon/kc-app-icon.svg" alt="App icon, medium" style="width:56px;display:block">
+          <img src="assets/logos/app-icon/kc-app-icon.svg" alt="App icon, tab size" style="width:32px;display:block">
+          <img src="assets/logos/mark/kc-mark-color.svg" alt="Brand mark" style="width:96px;display:block;margin-left:8px">
         </div>
       </div>
       <div style="padding:24px;border-bottom:2px solid #111;display:flex;flex-direction:column;gap:10px">
@@ -346,18 +488,22 @@
       <div style="display:flex;flex-direction:column;gap:8px"><div style="height:110px;background:#FF8A00;border:2px solid #111"></div><div style="font-family:'Space Mono',monospace;font-size:12px;font-weight:700">#FF8A00<br>HUSTLE ORANGE</div><div style="font-family:'Space Mono',monospace;font-size:10px;line-height:1.5">RGB 255 138 0<br>CMYK 0 46 100 0</div><button data-hex="#FF8A00" onclick="copyHex(this)" style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.06em;background:#fff;border:2px solid #111;padding:5px 8px;cursor:pointer;text-align:left;color:#111" class="hv2">COPY HEX</button><div style="font-size:12px;line-height:1.5">Action<br>Progress<br>Urgency</div></div>
       <div style="display:flex;flex-direction:column;gap:8px"><div style="height:110px;background:#F4F4F0;border:2px solid #111"></div><div style="font-family:'Space Mono',monospace;font-size:12px;font-weight:700">#F4F4F0<br>PAPER</div><div style="font-family:'Space Mono',monospace;font-size:10px;line-height:1.5">RGB 244 244 240<br>CMYK 0 0 2 4</div><button data-hex="#F4F4F0" onclick="copyHex(this)" style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.06em;background:#fff;border:2px solid #111;padding:5px 8px;cursor:pointer;text-align:left;color:#111" class="hv2">COPY HEX</button><div style="font-size:12px;line-height:1.5">Balance<br>Background<br>Space</div></div>
       <div style="display:flex;flex-direction:column;gap:8px"><div style="height:110px;background:#111111;border:2px solid #111"></div><div style="font-family:'Space Mono',monospace;font-size:12px;font-weight:700">#111111<br>INK BLACK</div><div style="font-family:'Space Mono',monospace;font-size:10px;line-height:1.5">RGB 17 17 17<br>CMYK 0 0 0 93</div><button data-hex="#111111" onclick="copyHex(this)" style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.06em;background:#fff;border:2px solid #111;padding:5px 8px;cursor:pointer;text-align:left;color:#111" class="hv2">COPY HEX</button><div style="font-size:12px;line-height:1.5">Structure<br>Text<br>Outlines</div></div>
+      <div style="display:flex;flex-direction:column;gap:8px"><div style="height:110px;background:#FF3B30;border:2px solid #111"></div><div style="font-family:'Space Mono',monospace;font-size:12px;font-weight:700">#FF3B30<br>ALERT RED</div><div style="font-family:'Space Mono',monospace;font-size:10px;line-height:1.5">RGB 255 59 48<br>CMYK 0 77 81 0</div><button data-hex="#FF3B30" onclick="copyHex(this)" style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.06em;background:#fff;border:2px solid #111;padding:5px 8px;cursor:pointer;text-align:left;color:#111" class="hv2">COPY HEX</button><div style="font-size:12px;line-height:1.5">UI only<br>Error fills<br>Delete buttons</div></div>
+      <div style="display:flex;flex-direction:column;gap:8px"><div style="height:110px;background:#C4161C;border:2px solid #111"></div><div style="font-family:'Space Mono',monospace;font-size:12px;font-weight:700">#C4161C<br>ALERT RED DEEP</div><div style="font-family:'Space Mono',monospace;font-size:10px;line-height:1.5">RGB 196 22 28<br>CMYK 0 89 86 23</div><button data-hex="#C4161C" onclick="copyHex(this)" style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.06em;background:#fff;border:2px solid #111;padding:5px 8px;cursor:pointer;text-align:left;color:#111" class="hv2">COPY HEX</button><div style="font-size:12px;line-height:1.5">UI only<br>Error text<br>Error borders</div></div>
     </div>
     <div style="padding:24px;display:flex;flex-direction:column;gap:12px;font-size:13px">
       <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">COLOUR USAGE</div>
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>Primary (logo)</span><span style="display:flex;border:2px solid #111"><span style="width:28px;height:18px;background:#FFD21C"></span><span style="width:28px;height:18px;background:#FF3F86"></span><span style="width:28px;height:18px;background:#1A73F5"></span></span></div>
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>Secondary</span><span style="display:flex;border:2px solid #111"><span style="width:42px;height:18px;background:#00C875"></span><span style="width:42px;height:18px;background:#FF8A00"></span></span></div>
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>Neutrals</span><span style="display:flex;border:2px solid #111"><span style="width:42px;height:18px;background:#F4F4F0"></span><span style="width:42px;height:18px;background:#111"></span></span></div>
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>Alerts</span><span style="display:flex;border:2px solid #111"><span style="width:42px;height:18px;background:#FF3B30"></span><span style="width:42px;height:18px;background:#00C875"></span></span></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>Alerts (UI only) — error · success</span><span style="display:flex;border:2px solid #111"><span style="width:28px;height:18px;background:#FF3B30"></span><span style="width:28px;height:18px;background:#C4161C"></span><span style="width:28px;height:18px;background:#00C875"></span></span></div>
       <div style="border-top:2px solid #111;padding-top:12px;margin-top:4px">
         <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px">RATIO</div>
         <div style="display:flex;height:26px;border:2px solid #111"><div style="flex:45;background:#F4F4F0"></div><div style="flex:25;background:#111"></div><div style="flex:15;background:#FFD21C"></div><div style="flex:10;background:#FF3F86"></div><div style="flex:5;background:#1A73F5"></div></div>
         <div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px">45 / 25 / 15 / 10 / 5</div>
       </div>
+      <div style="border-top:2px solid #111;padding-top:12px;font-size:12px;line-height:1.5"><b>Alert Red is for errors and destructive actions only</b>: never decoration, never in campaigns, and never Clan Pink in its place (pink means "us", red means "stop"). Always pair it with an icon and words, never colour alone. It sits outside the 45/25/15/10/5 ratio.</div>
+      <div style="border-top:2px solid #111;padding-top:12px;font-size:12px;line-height:1.5"><b>Logo-only colours.</b> The logo files use extra shades for their 3D sides and highlights (#0045BB, #0F5FE0, #DC1258, #EC2C74, #EDB900, #D9A400 and others). They belong to the artwork. Never pick them up for UI, type or layouts: interfaces use the flat palette above.</div>
     </div>
   </div>
 
@@ -373,6 +519,9 @@
       <div style="border:2px solid #111;background:#fff"><div style="background:#FF8A00;color:#111;padding:16px 12px;font-family:'Archivo Black',sans-serif;font-size:22px;border-bottom:2px solid #111">Aa</div><div style="padding:10px 12px;display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">BLACK ON ORANGE</span><span style="font-family:'Archivo Black',sans-serif;font-size:18px">8.9:1</span><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;align-self:flex-start;padding:2px 6px;white-space:nowrap;width:max-content;line-height:1.4;background:#00C875;color:#111">✓ AAA</span></div></div>
       <div style="border:2px solid #111;background:#fff"><div style="background:#F4F4F0;color:#111;padding:16px 12px;font-family:'Archivo Black',sans-serif;font-size:22px;border-bottom:2px solid #111">Aa</div><div style="padding:10px 12px;display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">INK ON PAPER</span><span style="font-family:'Archivo Black',sans-serif;font-size:18px">17.4:1</span><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;align-self:flex-start;padding:2px 6px;white-space:nowrap;width:max-content;line-height:1.4;background:#00C875;color:#111">✓ AAA</span></div></div>
       <div style="border:2px solid #111;background:#fff"><div style="background:#FFD21C;color:#fff;padding:16px 12px;font-family:'Archivo Black',sans-serif;font-size:22px;border-bottom:2px solid #111">Aa</div><div style="padding:10px 12px;display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">WHITE ON YELLOW</span><span style="font-family:'Archivo Black',sans-serif;font-size:18px">1.4:1</span><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;align-self:flex-start;padding:2px 6px;white-space:nowrap;width:max-content;line-height:1.4;background:#FF3B30;color:#111">✕ FAIL</span></div></div>
+      <div style="border:2px solid #111;background:#fff"><div style="background:#FF3B30;color:#111;padding:16px 12px;font-family:'Archivo Black',sans-serif;font-size:22px;border-bottom:2px solid #111">Aa</div><div style="padding:10px 12px;display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">INK ON ALERT RED</span><span style="font-family:'Archivo Black',sans-serif;font-size:18px">5.3:1</span><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;align-self:flex-start;padding:2px 6px;white-space:nowrap;width:max-content;line-height:1.4;background:#00C875;color:#111">✓ AA</span></div></div>
+      <div style="border:2px solid #111;background:#fff"><div style="background:#F4F4F0;color:#C4161C;padding:16px 12px;font-family:'Archivo Black',sans-serif;font-size:22px;border-bottom:2px solid #111">Aa</div><div style="padding:10px 12px;display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">DEEP RED ON PAPER</span><span style="font-family:'Archivo Black',sans-serif;font-size:18px">5.5:1</span><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;align-self:flex-start;padding:2px 6px;white-space:nowrap;width:max-content;line-height:1.4;background:#00C875;color:#111">✓ AA</span></div></div>
+      <div style="border:2px solid #111;background:#fff"><div style="background:#FF3B30;color:#fff;padding:16px 12px;font-family:'Archivo Black',sans-serif;font-size:22px;border-bottom:2px solid #111">Aa</div><div style="padding:10px 12px;display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">WHITE ON ALERT RED</span><span style="font-family:'Archivo Black',sans-serif;font-size:18px">3.6:1</span><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;align-self:flex-start;padding:2px 6px;white-space:nowrap;width:max-content;line-height:1.4;background:#FF8A00;color:#111">◐ LARGE ONLY</span></div></div>
     </div>
   </div>
 
@@ -382,10 +531,17 @@
     <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(26px,3.2vw,40px);line-height:1;text-transform:uppercase;flex:0 1 auto;min-width:0">TYPOGRAPHY</div>
     <div style="font-size:16px;font-weight:500;max-width:460px">Bold, clear and confident. Built for creators, everywhere.</div>
   </div>
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 36px;padding:28px;border-bottom:2px solid #111;background:#FFD21C">
+    <div style="flex:1 1 300px;min-width:0">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:10px">LOGO LETTERING — CUSTOM</div>
+      <img src="assets/logos/wordmark/kc-wordmark-color.svg" alt="Kreators Clan wordmark lettering" style="width:100%;max-width:520px;display:block">
+    </div>
+    <div style="flex:0 1 340px;font-size:13px;line-height:1.5;border-left:2px solid #111;padding-left:20px">The logo lettering is custom: tall, heavy, condensed capitals, drawn for the logo and outlined in the logo files. It is not a font, so never retype the logo; always use the official files. Set headlines in Archivo Black.</div>
+  </div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));border-bottom:2px solid #111">
     <div style="padding:28px;border-right:2px solid #111;display:flex;flex-direction:column;gap:18px">
       <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">DISPLAY — ARCHIVO BLACK</div>
-      <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(44px,5vw,72px);line-height:.95;padding-top:4px;text-transform:uppercase">KREATORS<br>CLAN</div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(44px,5vw,72px);line-height:.95;padding-top:4px;text-transform:uppercase">BIG<br>IDEAS</div>
       <div style="font-family:'Archivo Black',sans-serif;font-size:22px;line-height:1.3;word-break:break-all">ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789 !?@#%&amp;*()</div>
       <div style="font-size:12px;line-height:1.5">Headlines, stickers, CTAs. Always uppercase. Tight leading (0.9–1.05).</div>
     </div>
@@ -452,10 +608,49 @@
       <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:18px">HALFTONE DOTS — OCCASIONAL</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
         <div><div style="aspect-ratio:1;background:#FFD21C;border:3px solid #111;position:relative;overflow:hidden"><div style="position:absolute;left:0;bottom:0;width:60%;aspect-ratio:1;background:url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat;opacity:.2"></div></div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;margin-top:6px">STATIC · SUBTLE</div></div>
-        <div><div style="aspect-ratio:1;background:#FFD21C;border:3px solid #111;position:relative;overflow:hidden"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:15px">SHOT A</div><div class="kc-wipe"><div style="background:url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat;transform:scaleX(-1)"></div><div style="background:#111;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:15px;color:#FFD21C">SHOT B</div><div style="background:url('assets/kc-halftone-ink.svg') left bottom/100% 100% no-repeat"></div></div></div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;margin-top:6px">VIDEO · TRANSITION</div></div>
+        <div><canvas data-tr="halftone" data-a="vlogger" data-b="food" data-dur=".55" data-fps="24" style="width:100%;aspect-ratio:1;display:block;border:3px solid #111;background:#111;box-sizing:border-box"></canvas><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;margin-top:6px">VIDEO · HALFTONE MASK</div></div>
       </div>
-      <div style="font-size:12px;line-height:1.5;margin-top:16px">Not a default. On static work it's an occasional, subtle accent: one small patch at ~15–25% opacity, tucked into a corner, never behind copy or faces. Its real home is motion: a dot wipe between shots (8–12 frames) or a dot dissolve into the end card.</div>
+      <div style="font-size:12px;line-height:1.5;margin-top:16px">Not a default. On static work it's an occasional, subtle accent: one small patch at ~15–25% opacity, tucked into a corner, never behind copy or faces. Its real home is motion: the <b>Halftone Mask</b>, where dots populate, swell and merge, with the next shot showing through them. See 09 Motion.</div>
     </div>
+  </div>
+
+  <!-- 04b POSTER EFFECTS — COLLAGE KIT -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="kc-xerox" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer result="g"><feFuncR type="linear" slope="1.7" intercept="-.12"/><feFuncG type="linear" slope="1.7" intercept="-.12"/><feFuncB type="linear" slope="1.7" intercept="-.12"/></feComponentTransfer><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -16 3.1" result="sp"/><feComposite in="sp" in2="g" operator="over" result="c"/><feComponentTransfer in="c"><feFuncR type="discrete" tableValues="0 .42 1 1"/><feFuncG type="discrete" tableValues="0 .42 1 1"/><feFuncB type="discrete" tableValues="0 .42 1 1"/></feComponentTransfer></filter></svg>
+  <div style="padding:16px 28px;border-bottom:2px solid #111;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;background:#111;color:#F4F4F0">
+    <div style="font-family:'Archivo Black',sans-serif;font-size:22px">POSTER EFFECTS — THE COLLAGE KIT</div>
+    <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.08em">TYPE COLLAGE · ZINE · PRINT DEBRIS — THE KREATORS CLAN WAY</div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));border-bottom:2px solid #111">
+    <div style="padding:28px;border-right:2px solid #111;background:#F4F4F0">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:16px">EXAMPLE POSTER · 4:5</div>
+      
+<div style="position:relative;aspect-ratio:4/5;background:#FFD21C;border:3px solid #111;box-shadow:8px 8px 0 #111;overflow:hidden;container-type:inline-size">
+  <div style="position:absolute;right:-8%;top:-6%;width:56%;aspect-ratio:1;background:#FF3F86;border:3px solid #111;transform:rotate(8deg)"></div>
+  <div style="position:absolute;left:5%;top:4%;font-family:'Archivo Black',sans-serif;font-size:15.5cqw;line-height:.84;letter-spacing:-.02em;text-transform:uppercase;z-index:2">EVERY<br>CREATOR.</div>
+  <div style="position:absolute;left:7%;top:34%;width:62%;height:44%;transform:rotate(-4deg);z-index:1;filter:drop-shadow(6px 6px 0 #111)"><div style="position:absolute;inset:0;background:#fff;clip-path:polygon(0.0% 0.5%,2.0% 1.5%,5.3% 0.3%,8.2% 0.2%,10.4% 1.0%,13.1% 1.2%,15.9% 1.5%,18.3% 1.5%,20.1% 1.0%,21.9% 0.7%,24.7% 1.9%,27.7% 2.1%,31.0% 1.5%,32.9% 1.0%,35.9% 1.6%,38.7% 1.7%,42.0% 0.8%,45.5% 2.0%,47.6% 0.5%,50.3% 1.4%,53.6% 1.5%,55.7% 1.6%,58.6% 0.4%,61.4% 0.0%,63.7% 2.1%,65.4% 0.2%,68.4% 0.3%,71.4% 0.2%,74.7% 0.7%,76.8% 1.6%,78.4% 2.0%,81.7% 1.6%,84.7% 1.7%,87.5% 1.6%,90.8% 0.7%,93.8% 0.5%,96.1% 1.5%,99.5% 1.1%,99.0% 0.0%,99.6% 2.9%,97.9% 5.3%,98.7% 7.3%,99.0% 10.2%,99.2% 13.5%,99.5% 16.8%,98.9% 20.1%,98.7% 23.1%,97.9% 24.9%,99.3% 26.8%,98.8% 28.4%,98.5% 31.0%,98.8% 33.2%,98.3% 36.0%,99.6% 39.5%,99.8% 42.4%,97.9% 44.9%,98.6% 48.2%,99.6% 49.8%,99.4% 53.2%,99.3% 55.7%,99.0% 57.6%,98.1% 60.6%,99.6% 63.1%,99.2% 65.3%,98.2% 68.7%,98.5% 70.8%,99.5% 74.0%,98.4% 77.2%,99.6% 79.2%,98.7% 81.3%,98.9% 84.2%,99.6% 86.7%,98.6% 88.7%,98.1% 91.1%,98.1% 93.6%,98.0% 96.8%,99.0% 99.9%,100.0% 97.9%,97.0% 98.7%,93.9% 99.2%,91.6% 98.6%,88.4% 98.8%,85.2% 99.9%,83.4% 99.3%,80.8% 97.9%,77.7% 99.0%,76.1% 98.8%,73.2% 99.5%,71.3% 99.9%,68.6% 99.2%,66.1% 99.7%,63.2% 98.6%,61.3% 99.9%,58.3% 98.7%,55.1% 99.7%,52.2% 98.3%,49.9% 98.1%,46.7% 97.8%,43.9% 98.9%,41.7% 98.7%,40.0% 99.4%,37.8% 98.4%,35.9% 98.5%,34.3% 98.5%,32.1% 98.2%,30.0% 98.5%,28.1% 98.2%,24.7% 98.3%,21.8% 98.3%,18.4% 98.0%,16.4% 98.5%,13.3% 99.3%,11.5% 98.2%,9.1% 99.9%,5.8% 99.9%,3.8% 99.2%,1.2% 99.0%,1.8% 100.0%,1.4% 98.0%,0.1% 95.0%,0.7% 93.1%,1.1% 91.1%,1.0% 87.8%,1.5% 86.2%,0.9% 82.7%,0.2% 80.4%,2.1% 77.4%,1.2% 74.6%,0.4% 71.2%,0.2% 67.8%,2.0% 65.0%,0.9% 63.1%,1.4% 60.9%,1.8% 58.5%,2.0% 55.9%,0.5% 52.7%,1.0% 49.2%,0.2% 46.4%,1.7% 44.8%,1.3% 41.5%,1.4% 38.6%,2.1% 35.2%,2.1% 32.1%,0.3% 28.8%,0.3% 26.3%,2.1% 24.3%,0.5% 21.6%,1.9% 19.9%,1.6% 16.6%,0.5% 14.0%,0.6% 11.6%,1.8% 8.2%,0.1% 4.9%,0.8% 2.3%,1.4% 0.3%)"></div><div style="position:absolute;inset:0;clip-path:polygon(4.0% 4.1%,5.6% 4.9%,7.4% 4.6%,8.9% 4.7%,11.5% 4.6%,14.8% 4.3%,16.9% 4.5%,19.9% 5.0%,21.7% 4.7%,24.0% 4.9%,26.9% 4.8%,29.5% 4.8%,31.6% 5.1%,34.8% 5.0%,37.8% 4.5%,40.4% 4.1%,43.1% 4.2%,44.8% 4.7%,47.0% 4.4%,50.2% 4.1%,52.5% 4.4%,55.1% 4.6%,57.7% 4.7%,60.8% 5.5%,63.0% 5.6%,65.0% 4.4%,67.8% 4.6%,70.0% 4.3%,72.8% 5.5%,75.8% 4.1%,78.1% 4.1%,80.0% 4.2%,81.8% 4.6%,85.2% 4.4%,87.5% 5.0%,90.8% 5.0%,93.5% 4.5%,95.6% 5.5%,95.3% 4.0%,95.4% 6.9%,95.7% 10.3%,95.4% 12.1%,94.7% 14.8%,95.1% 17.4%,94.4% 19.0%,95.7% 22.2%,94.6% 25.7%,94.5% 27.3%,95.2% 30.0%,95.2% 32.6%,94.8% 34.7%,95.8% 36.7%,94.5% 38.6%,96.0% 41.8%,95.9% 45.2%,95.7% 48.1%,94.5% 49.9%,94.9% 51.9%,95.0% 54.4%,95.4% 56.5%,94.4% 58.2%,95.3% 61.6%,94.8% 64.2%,95.9% 67.5%,95.3% 70.3%,95.5% 72.1%,95.6% 74.0%,94.9% 76.4%,94.9% 79.4%,95.5% 82.2%,94.9% 85.4%,95.3% 87.3%,95.8% 89.2%,94.7% 92.3%,94.9% 94.9%,96.0% 94.8%,92.7% 95.0%,89.2% 95.7%,86.6% 94.6%,85.1% 94.7%,83.4% 95.4%,80.9% 95.9%,78.9% 94.4%,76.6% 95.0%,74.9% 95.1%,72.7% 95.2%,71.0% 95.8%,68.6% 95.8%,66.7% 95.7%,63.4% 95.0%,60.9% 96.0%,57.6% 94.9%,55.9% 95.0%,52.9% 94.7%,50.2% 95.1%,47.9% 94.7%,45.2% 95.7%,43.3% 95.2%,40.1% 94.9%,37.5% 95.5%,35.3% 95.1%,33.8% 95.5%,32.0% 95.3%,30.0% 95.7%,27.5% 94.6%,24.3% 94.7%,21.8% 94.9%,19.8% 95.1%,17.8% 94.6%,14.5% 94.6%,12.3% 95.0%,10.5% 96.0%,8.7% 95.9%,5.5% 94.9%,4.6% 96.0%,4.4% 93.8%,5.2% 91.7%,4.1% 88.2%,4.2% 85.5%,4.1% 83.2%,4.4% 81.6%,4.8% 78.9%,4.4% 76.6%,5.4% 74.7%,4.2% 73.2%,5.6% 70.6%,4.4% 68.6%,4.7% 66.3%,5.5% 63.6%,4.8% 60.7%,5.4% 58.8%,5.3% 55.5%,4.9% 53.1%,5.4% 49.9%,5.0% 48.2%,4.7% 45.1%,4.8% 43.0%,5.0% 41.4%,4.5% 39.2%,5.5% 37.2%,4.4% 35.0%,5.5% 32.0%,4.2% 28.7%,4.4% 26.8%,5.1% 25.2%,4.4% 21.8%,5.4% 19.9%,4.4% 16.5%,4.5% 13.8%,4.4% 10.7%,5.4% 9.0%,5.5% 5.7%,5.0% 4.2%)"><canvas data-print="halftone" data-shot-src="vlogger" data-bg="#FFFFFF" data-fx="0.68" style="position:absolute;inset:0;width:100%;height:100%;display:block"></canvas></div></div>
+  <div style="position:absolute;right:5%;top:47%;width:38%;height:27%;transform:rotate(6deg);z-index:3;filter:drop-shadow(5px 5px 0 #111)"><div style="position:absolute;inset:0;background:#fff;clip-path:polygon(0.0% 0.6%,1.6% 1.0%,3.5% 1.0%,6.3% 1.7%,8.0% 0.3%,9.6% 1.2%,12.1% 2.1%,14.0% 0.7%,16.6% 1.2%,19.3% 1.4%,20.8% 1.3%,23.7% 0.7%,25.5% 2.0%,27.7% 1.8%,29.3% 1.5%,32.1% 1.4%,35.0% 0.2%,38.5% 0.5%,41.1% 1.4%,43.8% 1.6%,46.5% 0.9%,48.0% 1.2%,50.1% 1.8%,52.1% 1.8%,54.1% 0.6%,56.4% 0.6%,58.3% 1.0%,61.7% 0.7%,64.4% 1.4%,67.3% 1.5%,69.6% 2.2%,72.4% 0.3%,75.3% 1.5%,78.3% 1.2%,79.9% 0.8%,81.9% 1.3%,85.3% 1.7%,87.4% 0.7%,89.7% 1.8%,92.1% 1.0%,94.1% 0.3%,96.1% 0.4%,99.4% 0.4%,97.8% 0.0%,98.2% 2.5%,98.3% 4.1%,98.7% 6.9%,98.1% 9.2%,97.8% 11.5%,97.9% 14.0%,97.9% 17.3%,99.2% 20.2%,99.0% 22.8%,98.3% 25.6%,99.8% 27.9%,98.3% 31.3%,100.0% 33.4%,98.2% 35.2%,99.1% 38.5%,99.5% 41.2%,98.8% 43.0%,98.8% 45.6%,97.8% 48.2%,97.9% 50.3%,98.3% 53.7%,99.2% 56.8%,98.3% 58.5%,98.2% 61.9%,98.1% 64.3%,98.8% 67.4%,99.9% 69.1%,99.0% 71.7%,99.7% 75.0%,99.8% 76.9%,98.7% 79.8%,97.8% 82.0%,99.7% 84.8%,98.3% 87.3%,99.3% 89.2%,98.8% 91.9%,98.1% 93.9%,98.8% 96.6%,98.4% 99.9%,100.0% 98.8%,97.2% 98.7%,95.4% 98.1%,92.8% 99.9%,89.7% 98.6%,87.8% 98.2%,85.4% 99.7%,83.0% 99.0%,80.2% 97.9%,78.5% 99.6%,76.3% 98.4%,74.3% 98.6%,71.9% 99.7%,69.8% 98.9%,66.5% 99.7%,63.3% 99.8%,61.7% 97.8%,58.5% 97.9%,55.1% 98.5%,53.3% 99.9%,51.4% 99.6%,49.8% 99.5%,46.3% 99.0%,43.2% 99.8%,40.9% 98.0%,37.4% 99.8%,34.5% 98.5%,32.4% 97.9%,29.7% 99.8%,26.7% 98.1%,24.0% 100.0%,20.8% 98.5%,17.4% 98.2%,15.5% 99.6%,12.7% 98.8%,10.9% 98.3%,9.0% 99.6%,6.2% 99.6%,3.5% 99.9%,0.2% 98.7%,1.1% 100.0%,0.8% 97.7%,0.8% 95.6%,1.9% 92.6%,2.2% 90.2%,1.9% 86.7%,1.0% 84.8%,1.7% 81.4%,0.6% 78.1%,1.5% 76.3%,0.5% 73.4%,0.7% 69.9%,1.4% 68.4%,0.7% 66.3%,1.6% 63.0%,1.7% 61.2%,1.0% 58.6%,1.0% 55.9%,0.6% 54.0%,0.1% 52.0%,1.5% 48.7%,0.3% 47.0%,2.2% 44.9%,0.6% 41.9%,1.1% 39.9%,0.3% 37.3%,1.9% 35.7%,1.8% 32.5%,1.5% 29.9%,1.5% 27.2%,0.8% 25.5%,1.3% 22.2%,1.8% 18.9%,1.1% 17.0%,1.2% 15.3%,0.4% 12.0%,1.5% 9.3%,1.6% 5.9%,1.4% 2.5%)"></div><div style="position:absolute;inset:0;clip-path:polygon(4.0% 4.3%,6.9% 4.0%,9.3% 4.5%,12.5% 4.8%,14.2% 5.1%,16.8% 5.2%,19.4% 5.5%,21.4% 5.3%,23.5% 4.5%,26.8% 4.1%,30.0% 5.0%,31.7% 5.2%,35.1% 5.6%,37.5% 5.0%,39.5% 4.8%,42.7% 5.1%,44.8% 4.7%,47.0% 5.5%,48.6% 4.8%,50.4% 4.8%,52.6% 5.4%,54.7% 5.2%,56.2% 4.3%,58.2% 4.7%,60.1% 4.3%,63.2% 5.4%,66.5% 4.8%,69.3% 4.7%,71.0% 4.0%,74.4% 4.5%,76.9% 4.9%,78.6% 5.6%,81.8% 5.2%,84.6% 5.0%,87.9% 4.7%,91.3% 5.0%,94.8% 5.1%,95.9% 4.0%,95.3% 5.6%,95.2% 7.2%,94.5% 10.3%,95.9% 11.9%,94.5% 15.3%,95.0% 18.4%,95.1% 20.5%,95.8% 23.2%,94.5% 26.0%,95.9% 28.2%,95.3% 30.1%,95.2% 33.5%,95.4% 35.6%,95.6% 38.2%,95.3% 40.7%,94.5% 43.7%,95.2% 46.8%,95.8% 49.1%,95.4% 51.7%,94.8% 53.6%,94.5% 55.1%,95.6% 57.2%,95.4% 59.8%,95.1% 62.8%,95.1% 65.7%,95.8% 68.1%,94.5% 70.0%,95.9% 73.3%,94.9% 76.7%,95.1% 78.4%,95.8% 80.6%,95.7% 82.4%,95.6% 84.7%,94.4% 86.8%,95.4% 90.2%,95.5% 91.8%,95.3% 94.5%,96.0% 95.9%,94.0% 95.4%,90.9% 94.6%,88.3% 95.0%,84.9% 95.3%,82.6% 95.9%,80.3% 94.7%,77.8% 95.2%,75.4% 94.9%,72.0% 95.8%,69.9% 95.1%,67.2% 94.8%,64.1% 95.9%,62.2% 95.7%,58.9% 94.6%,56.6% 94.7%,53.7% 94.9%,50.7% 95.1%,47.7% 95.8%,45.4% 95.6%,42.7% 95.0%,39.7% 95.2%,37.0% 95.6%,33.9% 95.9%,31.7% 94.6%,29.8% 95.2%,26.6% 95.8%,23.5% 95.1%,20.2% 95.2%,18.3% 94.5%,16.0% 96.0%,14.3% 94.5%,12.3% 94.9%,10.2% 94.6%,7.6% 95.5%,6.0% 94.7%,4.7% 96.0%,4.1% 93.6%,4.4% 92.0%,4.3% 90.0%,4.8% 88.3%,5.5% 86.7%,4.9% 84.1%,5.1% 81.8%,5.5% 79.5%,4.4% 77.6%,4.4% 74.6%,4.0% 72.7%,5.1% 71.2%,5.0% 69.6%,5.3% 67.9%,4.5% 66.1%,5.1% 64.3%,5.6% 61.7%,4.4% 58.3%,5.4% 55.6%,5.0% 52.8%,5.6% 49.3%,4.7% 46.8%,5.4% 45.1%,4.8% 42.3%,4.0% 39.9%,5.1% 38.1%,5.3% 36.6%,5.0% 35.0%,4.9% 32.5%,5.1% 29.3%,5.1% 27.2%,4.1% 23.9%,4.8% 20.9%,4.2% 18.8%,4.7% 17.3%,5.3% 14.2%,5.2% 12.5%,4.8% 9.6%,5.1% 6.8%,4.4% 5.3%)"><img src="assets/photos/kc-photo-food.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:url(#kc-xerox)"></div></div>
+  <div style="position:absolute;left:2%;top:33%;width:20%;height:5%;transform:rotate(-28deg);z-index:4;background:#FFF1A8;opacity:.92;clip-path:polygon(4.0% 0.0%,96.0% 0.0%,92.3% 0.0%,93.2% 17.0%,97.4% 31.6%,95.6% 49.5%,92.2% 64.5%,95.0% 78.8%,96.4% 97.3%,96.0% 100.0%,4.0% 100.0%,3.5% 100.0%,6.8% 88.2%,3.0% 70.0%,4.1% 59.1%,6.2% 44.1%,4.1% 28.1%,3.0% 12.4%,0.5% 1.9%);box-shadow:inset 0 0 0 999px rgba(255,255,255,.08)"></div>
+  <div style="position:absolute;right:9%;top:45%;width:16%;height:4.5%;transform:rotate(18deg);z-index:4;background:#FF8FB8;opacity:.92;clip-path:polygon(4.0% 0.0%,96.0% 0.0%,95.3% 0.0%,98.9% 15.4%,93.8% 27.2%,92.9% 37.5%,93.3% 47.6%,99.9% 62.7%,95.0% 79.6%,97.5% 93.7%,96.0% 100.0%,4.0% 100.0%,0.6% 100.0%,4.9% 81.6%,0.6% 70.5%,7.7% 59.5%,5.0% 48.4%,0.3% 28.7%,3.8% 14.9%);box-shadow:inset 0 0 0 999px rgba(255,255,255,.08)"></div>
+  <div style="position:absolute;left:5%;bottom:12.5%;z-index:4;line-height:1.1"><span style="display:inline-block;font-family:'Space Mono',monospace;font-weight:700;background:#fff;color:#111;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:8.6cqw;transform:rotate(-1.5deg) translateY(-3px)">A</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#1A73F5;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:7.0cqw;transform:rotate(1.2deg) translateY(2px)">N</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#111;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:7.0cqw;transform:rotate(-0.9deg) translateY(-3px)">Y</span><span style="display:inline-block;width:.45em;font-size:7.8cqw"></span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#FFD21C;color:#111;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:7.8cqw;transform:rotate(-6.2deg) translateY(0px)">S</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#111;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:7.8cqw;transform:rotate(1.2deg) translateY(-3px)">I</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#1A73F5;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:7.8cqw;transform:rotate(6.7deg) translateY(-3px)">Z</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#111;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:7.0cqw;transform:rotate(-5.0deg) translateY(-2px)">E</span><span style="display:inline-block;font-family:'Space Mono',monospace;font-weight:700;background:#fff;color:#111;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:7.8cqw;transform:rotate(2.5deg) translateY(-2px)">.</span></div>
+  <div style="position:absolute;right:6%;bottom:5%;transform:rotate(-12deg);z-index:4;border:3px solid #111;color:#111;padding:6px 10px;font-family:'Archivo Black',sans-serif;font-size:3.4cqw;line-height:1;text-align:center;letter-spacing:.02em;-webkit-mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E&quot;);mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E&quot;);-webkit-mask-size:160px;mask-size:160px">PAID ✓<br><span style='font-size:1.9em'>₹15</span></div>
+  <svg viewBox="0 0 120 120" style="position:absolute;left:64%;top:26%;width:14%;z-index:4;overflow:visible" aria-hidden="true"><path d="M10 14 C 40 10, 86 30, 96 92 M 74 76 L 97 96 L 112 68" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div style="position:absolute;left:5%;bottom:4.5%;background:#111;color:#FFD21C;padding:4px 8px;font-family:'Space Mono',monospace;font-size:2.4cqw;font-weight:700;letter-spacing:.08em;z-index:4">KREATORSCLAN.COM // JOIN FREE</div>
+  <div style="position:absolute;inset:0;pointer-events:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);mix-blend-mode:multiply;opacity:0.16"></div>
+  <div style="position:absolute;left:1.5%;top:2%;width:26px;height:26px;border-radius:50%;background:#111;color:#FFD21C;border:2px solid #FFD21C;font-family:'Archivo Black',sans-serif;font-size:13px;display:flex;align-items:center;justify-content:center;z-index:5" class="kc-callout">1</div><div style="position:absolute;left:2.5%;bottom:21%;width:26px;height:26px;border-radius:50%;background:#111;color:#FFD21C;border:2px solid #FFD21C;font-family:'Archivo Black',sans-serif;font-size:13px;display:flex;align-items:center;justify-content:center;z-index:5" class="kc-callout">2</div><div style="position:absolute;right:3%;top:42%;width:26px;height:26px;border-radius:50%;background:#111;color:#FFD21C;border:2px solid #FFD21C;font-family:'Archivo Black',sans-serif;font-size:13px;display:flex;align-items:center;justify-content:center;z-index:5" class="kc-callout">3</div><div style="position:absolute;right:2%;bottom:30%;width:26px;height:26px;border-radius:50%;background:#111;color:#FFD21C;border:2px solid #FFD21C;font-family:'Archivo Black',sans-serif;font-size:13px;display:flex;align-items:center;justify-content:center;z-index:5" class="kc-callout">4</div>
+</div>
+    </div>
+    <div style="padding:28px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:4px">EVERY POSTER = 4 LAYERS, IN THIS ORDER</div>
+      <div style="font-size:13px;line-height:1.5;margin-bottom:6px">Collage looks thrown together but is built in order. Chaos with a system: the maximal part is the debris, the brutal part is the order.</div>
+      <div style="display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:14px 0;border-bottom:2px solid #111"><div style="width:34px;height:34px;border-radius:50%;background:#111;color:#FFD21C;font-family:'Archivo Black',sans-serif;font-size:16px;display:flex;align-items:center;justify-content:center">1</div><div><div style="font-family:'Archivo Black',sans-serif;font-size:17px">ANCHOR</div><div style="font-size:13px;line-height:1.5;margin-top:3px">One Archivo Black headline, the biggest thing on the page, cropped or crammed. Everything else answers to it.</div></div></div><div style="display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:14px 0;border-bottom:2px solid #111"><div style="width:34px;height:34px;border-radius:50%;background:#111;color:#FF3F86;font-family:'Archivo Black',sans-serif;font-size:16px;display:flex;align-items:center;justify-content:center">2</div><div><div style="font-family:'Archivo Black',sans-serif;font-size:17px">ARGUMENT</div><div style="font-size:13px;line-height:1.5;margin-top:3px">A second voice that clashes: ransom-note letter chips, Space Mono tags, a stamp. Brand fonts only, no new typefaces.</div></div></div><div style="display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:14px 0;border-bottom:2px solid #111"><div style="width:34px;height:34px;border-radius:50%;background:#111;color:#1A73F5;font-family:'Archivo Black',sans-serif;font-size:16px;display:flex;align-items:center;justify-content:center">3</div><div><div style="font-family:'Archivo Black',sans-serif;font-size:17px">DEBRIS</div><div style="font-size:13px;line-height:1.5;margin-top:3px">Torn-paper cutouts (halftone or photocopy), tape strips, colour blocks, scribbles. Rough edges suggest a real, handmade history.</div></div></div><div style="display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding:14px 0;border-bottom:2px solid #111"><div style="width:34px;height:34px;border-radius:50%;background:#111;color:#00C875;font-family:'Archivo Black',sans-serif;font-size:16px;display:flex;align-items:center;justify-content:center">4</div><div><div style="font-family:'Archivo Black',sans-serif;font-size:17px">GLUE</div><div style="font-size:13px;line-height:1.5;margin-top:3px">One grain overlay across the whole poster (multiply, 25–40%). It turns separate files into a single printed object. Never skip it.</div></div></div>
+      <div style="margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">
+        <div style="border:3px solid #111;background:#FFD21C;padding:12px"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:6px">THE DOSE</div><div style="font-size:12px;line-height:1.5"><b>Torn paper + grain</b> on every poster, plus <b>2–3</b> other effects, never all eight. One hero cutout. One stamp. One scribble.</div></div>
+        <div style="border:3px solid #111;background:#111;color:#F4F4F0;padding:12px"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:6px;color:#FF3F86">✕ NOT US</div><div style="font-size:12px;line-height:1.5">Blackletter, occult or vintage engravings, sepia "aged" paper, crumpled-paper photos, AI-smoothed collage, colours outside the palette.</div></div>
+      </div>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px;padding:24px 28px;border-bottom:2px solid #111">
+    <div style="border:3px solid #111;background:#fff;display:flex;flex-direction:column"><div style="position:relative;aspect-ratio:1;border-bottom:3px solid #111;overflow:hidden;background:#00C875"><div style="position:absolute;left:12%;top:14%;width:76%;height:66%;transform:rotate(-5deg);filter:drop-shadow(6px 6px 0 #111)"><div style="position:absolute;inset:0;background:#fff;clip-path:polygon(0.0% 1.1%,2.5% 1.5%,5.6% 1.2%,8.3% 1.9%,10.5% 2.1%,13.5% 0.2%,16.3% 0.4%,18.5% 2.2%,20.8% 2.1%,24.0% 2.1%,26.0% 0.1%,29.1% 1.4%,31.9% 0.6%,34.9% 1.9%,38.0% 1.3%,41.0% 0.3%,44.2% 0.1%,47.5% 2.1%,50.6% 1.4%,53.8% 0.4%,55.6% 2.1%,58.0% 2.1%,60.4% 0.4%,62.3% 2.0%,64.0% 1.8%,66.6% 1.4%,68.9% 0.2%,70.6% 1.2%,73.4% 2.1%,76.6% 1.3%,80.0% 1.9%,82.8% 0.2%,85.4% 1.4%,88.7% 1.5%,91.9% 2.1%,94.3% 1.8%,96.9% 0.4%,99.5% 1.6%,99.0% 0.0%,98.7% 2.7%,98.0% 6.1%,99.8% 8.6%,97.9% 11.3%,98.3% 13.9%,99.9% 15.9%,99.4% 17.7%,98.7% 20.1%,99.8% 21.8%,97.8% 25.2%,99.2% 28.0%,99.7% 31.0%,98.0% 33.5%,99.1% 35.6%,99.0% 38.4%,97.9% 40.9%,99.0% 43.9%,97.9% 47.0%,99.6% 50.0%,99.5% 53.2%,99.7% 55.4%,99.2% 58.2%,99.6% 60.8%,99.2% 63.8%,97.8% 66.5%,98.4% 68.3%,99.6% 70.2%,98.8% 71.8%,98.0% 73.9%,98.1% 76.0%,97.8% 79.0%,98.1% 82.4%,99.8% 84.9%,98.4% 87.9%,99.0% 91.1%,98.1% 94.1%,97.8% 96.8%,99.7% 99.6%,100.0% 98.7%,98.3% 99.7%,95.5% 98.1%,92.8% 99.5%,89.7% 98.5%,86.5% 99.6%,83.7% 98.5%,81.2% 99.6%,79.3% 98.1%,76.1% 99.8%,74.4% 97.9%,72.7% 100.0%,70.1% 98.4%,67.3% 99.5%,64.7% 97.9%,61.6% 99.4%,58.5% 98.0%,56.0% 98.2%,54.4% 97.9%,52.5% 98.7%,50.6% 98.8%,48.8% 98.6%,47.1% 99.9%,44.0% 99.9%,42.5% 97.9%,39.3% 99.1%,37.6% 99.9%,34.6% 99.1%,32.8% 98.6%,30.3% 98.8%,28.7% 98.9%,25.8% 99.7%,23.5% 97.9%,21.0% 99.6%,18.2% 98.1%,16.4% 97.9%,13.9% 98.1%,11.3% 99.7%,9.2% 98.6%,5.8% 99.9%,4.1% 99.7%,1.1% 99.9%,1.5% 100.0%,2.1% 97.1%,0.0% 94.8%,0.0% 93.0%,1.1% 90.2%,1.1% 87.1%,0.5% 85.0%,1.1% 82.5%,1.4% 80.8%,1.0% 77.9%,1.2% 75.9%,0.6% 72.8%,1.9% 70.4%,1.2% 68.5%,1.5% 65.1%,0.7% 63.5%,1.2% 60.1%,1.2% 56.8%,2.2% 53.6%,1.3% 50.7%,0.5% 48.4%,0.6% 45.6%,2.1% 42.6%,1.2% 40.6%,1.1% 38.8%,1.8% 35.6%,2.2% 33.1%,1.6% 31.1%,1.5% 28.2%,1.0% 25.0%,1.2% 22.7%,1.2% 19.9%,0.1% 16.9%,1.6% 14.3%,1.0% 10.9%,1.0% 8.0%,1.5% 6.4%,1.0% 4.5%,1.5% 1.6%)"></div><div style="position:absolute;inset:0;clip-path:polygon(4.0% 4.7%,7.2% 5.4%,10.0% 4.9%,13.4% 5.3%,16.1% 4.1%,18.7% 4.1%,21.8% 4.7%,24.6% 4.3%,27.3% 5.2%,29.4% 5.0%,32.6% 5.0%,34.9% 4.5%,37.3% 4.7%,40.3% 5.1%,43.2% 5.6%,46.1% 4.9%,47.8% 4.9%,50.3% 4.0%,52.6% 4.5%,55.6% 4.0%,57.5% 4.8%,60.9% 5.5%,62.9% 5.3%,66.3% 5.1%,69.1% 4.2%,71.2% 4.5%,73.6% 4.7%,75.6% 5.0%,78.1% 4.8%,79.7% 4.8%,82.5% 5.4%,84.9% 4.3%,87.0% 5.2%,89.6% 4.3%,92.3% 4.4%,94.1% 5.4%,95.5% 4.0%,95.8% 6.2%,95.4% 7.8%,95.8% 10.7%,95.3% 12.3%,95.5% 14.9%,94.5% 17.3%,94.5% 20.6%,95.2% 23.9%,95.1% 26.2%,96.0% 28.9%,95.5% 30.9%,95.1% 33.8%,94.5% 35.5%,94.6% 38.5%,95.8% 40.1%,95.3% 43.3%,95.6% 45.2%,95.9% 47.1%,94.6% 50.0%,95.0% 52.8%,95.6% 55.3%,95.5% 57.3%,94.6% 60.2%,95.0% 62.4%,94.4% 64.2%,95.1% 66.2%,94.9% 69.6%,95.8% 72.9%,94.9% 74.9%,95.9% 78.4%,94.6% 81.7%,94.6% 85.0%,95.7% 87.0%,94.9% 89.1%,95.1% 91.4%,95.7% 93.8%,96.0% 95.5%,93.7% 95.7%,91.9% 94.8%,88.4% 95.2%,85.0% 94.8%,82.9% 95.1%,80.2% 95.5%,78.1% 94.5%,75.4% 95.5%,73.5% 95.1%,70.8% 94.7%,68.6% 95.3%,65.4% 94.8%,62.2% 95.1%,60.3% 95.7%,57.6% 95.3%,54.9% 95.4%,52.3% 95.9%,50.5% 95.0%,47.6% 95.3%,44.8% 95.4%,41.9% 95.5%,40.0% 95.9%,36.8% 94.7%,33.5% 95.9%,30.2% 95.1%,27.7% 95.2%,25.9% 94.6%,24.0% 95.8%,22.0% 95.9%,20.4% 95.9%,18.8% 94.8%,17.0% 95.9%,13.6% 95.3%,11.4% 96.0%,9.8% 94.9%,6.4% 94.8%,4.6% 96.0%,5.4% 92.9%,5.3% 90.9%,4.3% 87.8%,5.6% 86.2%,4.1% 83.9%,4.8% 81.5%,4.2% 78.9%,5.5% 75.8%,4.5% 74.2%,4.7% 71.6%,5.1% 70.1%,4.9% 67.5%,5.4% 65.6%,5.3% 63.3%,4.5% 60.1%,4.1% 58.0%,4.8% 56.0%,4.2% 54.3%,4.8% 52.2%,4.4% 50.0%,5.0% 48.4%,4.4% 45.3%,5.1% 43.7%,4.7% 41.0%,5.5% 38.1%,5.1% 35.3%,5.0% 32.1%,4.5% 30.0%,4.4% 27.4%,5.6% 24.7%,5.3% 22.0%,4.1% 19.5%,5.0% 16.9%,5.4% 15.0%,4.9% 13.1%,5.5% 11.2%,4.7% 9.5%,4.9% 6.6%,5.6% 5.0%)"><img src="assets/photos/kc-photo-selfie.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:url(#kc-xerox)"></div></div><div style="position:absolute;inset:0;pointer-events:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);mix-blend-mode:multiply;opacity:0.14"></div></div><div style="padding:12px 14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:16px">TORN PAPER</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">HERO EFFECT</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">Every cutout and scrap gets a white, uneven 8–14px torn edge and a hard ink shadow. This is the default edge for any photo in a poster.</div></div></div><div style="border:3px solid #111;background:#fff;display:flex;flex-direction:column"><div style="position:relative;aspect-ratio:1;border-bottom:3px solid #111;overflow:hidden;background:#fff"><div style="position:absolute;inset:0"><img src="assets/photos/kc-photo-clan.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:url(#kc-xerox)"></div><div style="position:absolute;inset:0;pointer-events:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);mix-blend-mode:multiply;opacity:0.22"></div></div><div style="padding:12px 14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:16px">PHOTOCOPY</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">B&amp;W · XEROX</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">Threshold black and white with crushed blacks and toner speckle. It makes cheap phone photos look intentional, and it's the default for people.</div></div></div><div style="border:3px solid #111;background:#fff;display:flex;flex-direction:column"><div style="position:relative;aspect-ratio:1;border-bottom:3px solid #111;overflow:hidden;background:#FF3F86"><div style="position:absolute;left:10%;top:12%;width:80%;height:70%;transform:rotate(4deg);filter:drop-shadow(6px 6px 0 #111)"><div style="position:absolute;inset:0;background:#fff;clip-path:polygon(0.0% 2.1%,1.6% 1.0%,4.1% 1.9%,6.4% 1.8%,8.2% 2.2%,10.5% 1.4%,12.7% 0.6%,14.3% 0.5%,15.8% 1.9%,17.7% 1.2%,19.7% 1.2%,22.0% 1.6%,25.3% 1.7%,28.7% 0.3%,31.6% 1.7%,34.2% 1.6%,36.7% 0.1%,38.6% 1.8%,40.4% 0.9%,43.6% 0.7%,45.9% 2.1%,47.4% 0.7%,50.0% 0.2%,51.8% 1.7%,53.7% 1.6%,56.4% 0.8%,59.0% 0.3%,61.6% 1.1%,64.6% 1.5%,68.1% 1.6%,71.2% 0.2%,74.6% 1.4%,76.6% 0.8%,79.8% 1.1%,83.1% 0.1%,85.9% 1.9%,88.8% 1.6%,91.7% 1.8%,93.9% 1.9%,95.5% 0.1%,97.3% 1.1%,100.0% 0.0%,98.5% 2.8%,98.0% 5.3%,98.7% 7.9%,99.2% 9.7%,99.2% 13.2%,98.9% 15.1%,98.2% 18.2%,99.0% 21.3%,98.3% 24.3%,98.6% 27.5%,99.2% 30.1%,99.1% 33.3%,99.6% 35.2%,98.8% 36.8%,99.2% 39.8%,98.1% 41.6%,98.7% 43.6%,99.8% 46.5%,99.6% 49.3%,99.1% 52.5%,99.3% 54.5%,98.1% 57.0%,99.8% 58.8%,98.1% 62.2%,98.2% 65.2%,98.1% 67.9%,99.0% 70.9%,98.6% 73.5%,98.9% 75.6%,99.3% 77.3%,99.1% 79.0%,98.0% 82.2%,98.7% 84.8%,99.0% 87.8%,99.2% 90.4%,97.8% 92.9%,98.0% 96.2%,97.9% 98.0%,100.0% 99.7%,98.0% 98.9%,94.9% 98.7%,93.4% 98.3%,90.4% 99.7%,88.6% 98.0%,86.5% 98.1%,84.1% 99.6%,81.3% 98.8%,79.7% 99.9%,76.4% 99.9%,73.1% 98.2%,70.0% 99.3%,68.3% 97.9%,66.2% 99.1%,63.7% 99.8%,60.6% 99.8%,57.3% 98.7%,54.5% 99.0%,51.7% 100.0%,48.7% 99.0%,45.6% 99.1%,43.8% 98.1%,41.3% 99.7%,39.1% 99.5%,36.0% 98.1%,33.6% 99.9%,31.1% 98.3%,27.9% 99.6%,26.3% 98.8%,24.2% 98.7%,22.3% 98.5%,19.0% 99.1%,15.7% 97.8%,14.0% 98.7%,11.7% 99.8%,9.6% 98.0%,6.2% 99.7%,2.7% 98.4%,0.4% 100.0%,0.3% 98.3%,0.4% 96.7%,0.5% 93.2%,2.0% 90.3%,0.5% 87.4%,1.7% 84.9%,0.7% 81.8%,0.3% 79.7%,2.0% 76.5%,0.6% 74.5%,0.2% 71.4%,2.2% 68.7%,0.2% 66.0%,0.1% 64.4%,0.7% 62.4%,1.5% 59.3%,1.8% 57.8%,1.9% 55.0%,0.7% 52.2%,1.8% 49.3%,2.0% 47.6%,0.9% 45.3%,0.1% 42.7%,1.5% 40.9%,0.2% 39.3%,0.4% 37.3%,0.8% 34.8%,0.7% 31.8%,0.2% 29.4%,2.1% 26.5%,2.2% 23.5%,0.1% 20.5%,2.1% 17.7%,2.1% 16.2%,1.7% 14.5%,1.2% 11.5%,1.3% 9.2%,1.7% 6.8%,0.2% 4.9%,1.0% 1.6%)"></div><div style="position:absolute;inset:0;clip-path:polygon(4.0% 5.5%,6.3% 5.1%,9.7% 5.0%,12.5% 5.3%,15.2% 5.5%,18.2% 4.3%,21.5% 4.8%,24.9% 4.7%,27.0% 4.1%,28.6% 4.6%,31.6% 4.6%,33.7% 5.4%,37.1% 4.6%,39.4% 5.0%,42.8% 5.3%,44.6% 5.4%,46.4% 4.2%,48.6% 5.0%,51.8% 4.9%,54.9% 5.0%,57.9% 4.1%,60.7% 4.6%,62.8% 4.5%,65.0% 5.4%,66.9% 5.5%,69.2% 4.9%,70.8% 4.7%,73.0% 5.3%,76.1% 4.2%,79.5% 5.4%,81.6% 4.6%,83.3% 4.3%,84.9% 5.4%,87.3% 4.9%,90.7% 5.0%,93.4% 4.5%,95.2% 4.1%,95.8% 4.0%,95.8% 5.6%,95.7% 7.8%,95.9% 11.2%,94.4% 14.3%,96.0% 16.7%,94.6% 18.8%,94.8% 21.7%,94.7% 23.9%,95.1% 26.0%,94.6% 27.8%,94.5% 31.1%,95.3% 33.8%,96.0% 35.6%,95.0% 37.7%,95.2% 41.0%,95.9% 43.4%,95.2% 45.2%,95.9% 48.2%,95.8% 50.5%,95.0% 53.7%,94.4% 55.4%,94.7% 57.2%,95.1% 60.7%,95.7% 63.3%,95.0% 66.7%,95.7% 68.7%,95.5% 70.5%,95.5% 72.9%,94.9% 74.9%,95.0% 77.8%,95.8% 80.8%,95.6% 82.7%,95.5% 85.5%,94.9% 87.0%,95.2% 89.5%,95.6% 91.2%,95.9% 94.6%,96.0% 95.4%,93.6% 95.1%,90.2% 94.6%,87.4% 94.8%,84.1% 95.5%,81.8% 95.7%,79.0% 95.1%,76.6% 95.0%,73.4% 95.7%,70.9% 95.4%,68.0% 95.5%,64.7% 94.6%,62.3% 94.4%,60.5% 95.6%,57.1% 96.0%,54.2% 95.5%,51.9% 94.4%,48.6% 94.6%,47.0% 95.9%,45.1% 95.2%,42.2% 95.4%,39.1% 94.8%,37.2% 94.4%,35.5% 94.5%,32.7% 94.6%,29.8% 95.8%,27.4% 95.2%,24.3% 95.8%,20.9% 95.9%,18.6% 94.6%,15.9% 95.8%,14.1% 95.4%,12.5% 95.9%,9.2% 95.5%,6.7% 95.4%,5.4% 96.0%,5.2% 93.3%,4.9% 89.8%,4.7% 86.7%,5.1% 84.8%,4.5% 82.8%,5.1% 80.0%,5.4% 78.1%,4.9% 74.7%,5.3% 71.9%,5.4% 68.7%,4.2% 65.6%,4.7% 62.6%,4.6% 59.7%,4.8% 58.2%,5.6% 56.3%,4.7% 54.3%,4.4% 51.5%,5.3% 48.0%,4.9% 44.7%,5.1% 42.3%,4.8% 39.4%,4.3% 37.1%,5.3% 34.9%,5.4% 33.1%,5.3% 30.3%,4.0% 27.0%,5.1% 24.6%,4.1% 21.3%,4.7% 19.3%,4.3% 16.9%,4.7% 14.7%,5.1% 11.3%,4.0% 9.4%,5.4% 6.8%,4.2% 4.5%)"><canvas data-print="halftone" data-shot-src="gimbal" data-bg="#FFFFFF" data-fx="0.5" style="position:absolute;inset:0;width:100%;height:100%;display:block"></canvas></div></div></div><div style="padding:12px 14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:16px">HALFTONE CUTOUT</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">INK DOTS</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">A coarse dot screen on one hero cutout per poster. Ink on white, or ink on a brand colour. Use it at full strength here, unlike the faint corner patch.</div></div></div><div style="border:3px solid #111;background:#fff;display:flex;flex-direction:column"><div style="position:relative;aspect-ratio:1;border-bottom:3px solid #111;overflow:hidden;background:#F4F4F0"><div style="position:absolute;inset:0"><canvas data-print="riso" data-shot-src="product" data-fx=0.5 data-fy=0.78 style="position:absolute;inset:0;width:100%;height:100%;display:block"></canvas></div><div style="position:absolute;inset:0;pointer-events:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);mix-blend-mode:multiply;opacity:0.15"></div></div><div style="padding:12px 14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:16px">RISO MISPRINT</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">2 PLATES</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">A pink plate and a blue plate, slightly out of register, overprinted (multiply). Use it for type-light posters or event and gig-style drops. It's the still version of the Misprint transition.</div></div></div><div style="border:3px solid #111;background:#fff;display:flex;flex-direction:column"><div style="position:relative;aspect-ratio:1;border-bottom:3px solid #111;overflow:hidden;background:#1A73F5"><div style="position:absolute;left:14%;top:18%;width:72%;height:60%;transform:rotate(-3deg);filter:drop-shadow(5px 5px 0 #111)"><div style="position:absolute;inset:0;background:#fff;clip-path:polygon(0.0% 0.5%,3.3% 0.2%,6.2% 1.9%,8.7% 1.0%,11.7% 1.6%,13.3% 1.5%,16.8% 1.1%,18.8% 1.1%,20.6% 0.6%,23.0% 1.2%,24.8% 0.0%,27.6% 0.8%,30.4% 2.1%,32.0% 1.0%,33.7% 0.8%,36.0% 0.3%,38.0% 1.2%,41.0% 0.2%,44.2% 1.2%,46.4% 2.0%,48.3% 1.6%,49.9% 0.8%,53.0% 2.0%,55.5% 0.5%,57.6% 1.2%,59.9% 1.6%,63.3% 1.3%,65.8% 0.6%,68.6% 0.1%,71.2% 1.9%,73.0% 1.3%,75.1% 1.1%,77.5% 0.5%,79.1% 1.6%,81.9% 1.2%,84.4% 1.2%,86.5% 1.4%,89.8% 0.5%,92.3% 1.2%,95.4% 0.3%,97.2% 1.4%,99.2% 0.0%,98.2% 2.3%,98.9% 5.6%,99.0% 8.2%,99.5% 10.8%,99.1% 12.8%,99.5% 14.8%,98.1% 18.2%,99.6% 21.1%,98.6% 22.9%,99.3% 26.2%,99.9% 27.8%,98.5% 30.2%,99.7% 33.2%,99.9% 35.8%,99.4% 38.6%,98.8% 41.4%,98.0% 44.5%,99.8% 46.5%,99.5% 48.1%,99.3% 50.2%,99.5% 51.9%,98.0% 54.5%,97.9% 57.7%,99.8% 60.3%,99.3% 63.4%,99.9% 66.2%,99.4% 68.8%,98.8% 70.5%,97.8% 73.3%,97.9% 76.4%,98.2% 78.7%,99.4% 80.6%,99.6% 83.7%,98.4% 85.8%,99.1% 88.4%,99.5% 90.8%,99.6% 92.8%,99.3% 94.4%,99.1% 97.4%,99.4% 99.3%,100.0% 98.6%,97.0% 99.8%,94.6% 99.6%,91.9% 99.9%,89.4% 99.4%,86.5% 99.9%,84.7% 99.4%,82.6% 99.3%,79.9% 98.4%,77.6% 99.6%,74.8% 98.5%,71.7% 97.9%,70.1% 99.9%,67.9% 99.4%,65.7% 99.6%,62.7% 99.3%,61.1% 99.9%,57.9% 99.5%,55.9% 99.4%,53.1% 99.1%,51.3% 97.9%,49.5% 99.2%,47.9% 99.2%,45.8% 98.6%,42.7% 98.0%,40.9% 98.9%,39.1% 99.9%,35.7% 99.6%,32.9% 100.0%,29.5% 99.5%,26.7% 98.3%,24.4% 98.0%,21.9% 99.4%,20.0% 99.9%,17.2% 99.2%,13.8% 98.1%,11.6% 97.9%,8.1% 100.0%,6.3% 99.3%,4.0% 99.4%,1.6% 99.4%,2.0% 100.0%,0.5% 96.8%,1.8% 93.3%,0.1% 90.0%,1.6% 86.8%,1.6% 84.6%,1.9% 83.1%,1.2% 80.8%,1.4% 77.5%,0.9% 74.8%,1.6% 73.1%,1.8% 70.4%,1.1% 67.6%,1.5% 65.8%,0.0% 62.7%,2.0% 60.1%,2.1% 58.3%,1.3% 56.7%,1.0% 54.9%,1.8% 53.1%,1.9% 50.2%,1.8% 47.7%,1.6% 44.9%,1.7% 42.2%,0.4% 39.4%,1.5% 37.1%,0.1% 35.5%,1.5% 33.7%,1.4% 31.1%,0.3% 28.9%,0.5% 26.3%,2.0% 24.3%,1.7% 21.8%,1.6% 19.3%,0.2% 16.6%,1.3% 14.8%,1.9% 12.3%,0.0% 10.2%,0.9% 7.9%,0.3% 5.7%,1.3% 3.3%)"></div><div style="position:absolute;inset:0;clip-path:polygon(4.0% 5.6%,5.7% 4.8%,8.9% 5.3%,11.5% 4.3%,14.7% 5.5%,17.9% 5.0%,20.5% 4.6%,23.3% 5.3%,26.3% 5.1%,29.4% 4.3%,32.2% 4.2%,35.1% 4.8%,37.0% 4.5%,40.2% 4.7%,42.4% 5.5%,44.7% 4.5%,47.5% 5.1%,50.1% 4.3%,52.9% 4.2%,55.7% 5.1%,58.9% 5.0%,61.5% 4.8%,64.1% 5.5%,65.9% 4.7%,68.3% 4.3%,70.8% 5.3%,72.5% 4.2%,74.9% 4.8%,78.1% 4.6%,80.1% 4.1%,83.1% 5.2%,85.2% 4.4%,88.3% 5.2%,89.9% 4.3%,92.6% 5.0%,94.9% 5.1%,95.5% 4.0%,96.0% 5.7%,95.2% 8.3%,95.6% 10.8%,95.5% 12.5%,95.5% 14.0%,95.6% 15.7%,94.4% 18.7%,94.5% 20.7%,94.9% 23.9%,95.5% 25.8%,95.4% 27.3%,95.1% 29.0%,95.0% 31.6%,94.5% 33.2%,95.4% 35.3%,95.4% 37.0%,95.2% 39.7%,95.5% 41.4%,95.0% 43.7%,95.6% 45.2%,95.7% 47.9%,95.4% 50.1%,95.2% 53.0%,95.0% 55.8%,94.9% 58.2%,95.9% 61.4%,94.8% 63.2%,95.8% 65.9%,95.9% 67.9%,94.9% 70.6%,95.9% 72.5%,95.8% 74.0%,95.9% 77.3%,95.6% 79.7%,94.9% 82.1%,95.4% 83.7%,95.4% 86.4%,95.2% 89.6%,96.0% 92.3%,95.3% 95.1%,96.0% 94.6%,94.3% 95.1%,92.3% 94.6%,90.4% 96.0%,87.3% 95.2%,84.1% 95.0%,81.1% 95.0%,78.4% 95.3%,75.4% 94.6%,73.3% 94.8%,69.9% 94.5%,67.8% 95.0%,64.8% 95.6%,61.9% 95.9%,58.5% 95.0%,56.9% 95.8%,53.4% 95.2%,50.4% 95.2%,47.1% 94.4%,44.5% 94.8%,42.8% 94.5%,39.6% 95.1%,37.7% 95.1%,34.6% 94.9%,32.4% 95.1%,30.1% 95.3%,27.2% 95.8%,24.3% 94.6%,22.6% 95.2%,19.8% 94.9%,17.4% 94.6%,15.1% 95.4%,13.2% 95.2%,10.1% 95.2%,7.7% 95.9%,5.5% 94.8%,4.1% 96.0%,5.4% 92.8%,5.1% 89.9%,5.4% 87.2%,5.4% 84.7%,4.5% 82.6%,4.6% 80.0%,4.2% 77.4%,4.1% 74.3%,4.4% 71.0%,5.6% 68.2%,4.6% 66.5%,4.1% 64.9%,5.0% 63.2%,4.4% 59.9%,4.8% 57.1%,4.3% 53.7%,4.2% 50.4%,4.9% 47.3%,5.1% 44.8%,4.6% 42.9%,4.0% 41.2%,5.5% 39.0%,4.2% 36.2%,4.1% 32.8%,4.3% 29.8%,4.4% 26.3%,4.8% 24.4%,4.7% 22.5%,5.3% 19.6%,5.5% 17.1%,4.1% 14.3%,4.9% 12.1%,4.2% 8.6%,4.7% 7.1%)"><img src="assets/photos/kc-photo-vlogger.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center;filter:url(#kc-xerox)"></div></div><div style="position:absolute;left:6%;top:14%;width:30%;height:9%;transform:rotate(-32deg);background:#FFF1A8;opacity:.92;clip-path:polygon(4.0% 0.0%,96.0% 0.0%,99.3% 0.0%,96.4% 11.4%,99.7% 26.2%,95.6% 40.0%,95.1% 55.8%,99.0% 74.9%,92.4% 92.1%,96.0% 100.0%,4.0% 100.0%,4.4% 100.0%,4.3% 84.0%,7.4% 68.9%,1.1% 56.1%,2.1% 36.1%,3.5% 23.4%,3.0% 4.4%);box-shadow:inset 0 0 0 999px rgba(255,255,255,.08)"></div><div style="position:absolute;right:5%;bottom:16%;width:30%;height:9%;transform:rotate(-24deg);background:#FF8FB8;opacity:.92;clip-path:polygon(4.0% 0.0%,96.0% 0.0%,92.7% 0.0%,93.2% 19.5%,98.7% 36.9%,94.4% 54.4%,97.8% 67.9%,97.3% 87.5%,96.0% 100.0%,4.0% 100.0%,3.1% 100.0%,5.8% 85.9%,4.3% 71.7%,5.1% 55.3%,1.8% 44.9%,4.6% 27.9%,0.4% 9.5%);box-shadow:inset 0 0 0 999px rgba(255,255,255,.08)"></div></div><div style="padding:12px 14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:16px">TAPE</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">ANCHORS</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">1–3 strips of masking tape with torn ends hold scraps to the page. Use cream or pink, slightly see-through, at the corners only, never across a face.</div></div></div><div style="border:3px solid #111;background:#fff;display:flex;flex-direction:column"><div style="position:relative;aspect-ratio:1;border-bottom:3px solid #111;overflow:hidden;background:#F4F4F0"><div style="position:absolute;inset:0;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:10px 0;padding:10%"><div><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#111;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:31px;transform:rotate(-5.2deg) translateY(2px)">J</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#FF3F86;color:#111;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:31px;transform:rotate(-6.1deg) translateY(-3px)">O</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#1A73F5;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:28px;transform:rotate(-3.7deg) translateY(3px)">I</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#FF3F86;color:#111;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:30px;transform:rotate(0.7deg) translateY(-1px)">N</span></div><div><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#1A73F5;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:20px;transform:rotate(-2.0deg) translateY(1px)">T</span><span style="display:inline-block;font-family:'Archivo',sans-serif;font-weight:700;font-style:italic;background:#00C875;color:#111;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:23px;transform:rotate(0.4deg) translateY(2px)">H</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#111;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:23px;transform:rotate(5.6deg) translateY(-2px)">E</span><span style="display:inline-block;width:.45em;font-size:22px"></span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#FF3F86;color:#111;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:24px;transform:rotate(-1.7deg) translateY(-2px)">C</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#111;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:19px;transform:rotate(-4.0deg) translateY(-1px)">L</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#FF3F86;color:#111;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:20px;transform:rotate(4.2deg) translateY(-2px)">A</span><span style="display:inline-block;font-family:'Archivo Black',sans-serif;background:#1A73F5;color:#fff;border:2px solid #111;padding:.04em .16em;margin:0 .03em;line-height:1;font-size:22px;transform:rotate(-5.1deg) translateY(3px)">N</span></div></div><div style="position:absolute;inset:0;pointer-events:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);mix-blend-mode:multiply;opacity:0.14"></div></div><div style="padding:12px 14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:16px">RANSOM CHIPS</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">ARGUMENT TYPE</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">Cut-out letter chips in brand colours and brand fonts. Use them for 1–3 short words, never for the headline or for body copy, and keep them readable.</div></div></div><div style="border:3px solid #111;background:#fff;display:flex;flex-direction:column"><div style="position:relative;aspect-ratio:1;border-bottom:3px solid #111;overflow:hidden;background:#FFD21C"><div style="position:absolute;left:16%;top:20%;transform:rotate(-10deg);border:3px solid #FF3F86;color:#FF3F86;padding:6px 10px;font-family:'Archivo Black',sans-serif;font-size:22px;line-height:1;text-align:center;letter-spacing:.02em;-webkit-mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E&quot;);mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E&quot;);-webkit-mask-size:160px;mask-size:160px">PAID ✓<br><span style='font-size:2em'>₹15</span></div><div style="position:absolute;right:10%;bottom:16%;transform:rotate(7deg);border:3px solid #111;color:#111;padding:6px 10px;font-family:'Archivo Black',sans-serif;font-size:16px;line-height:1;text-align:center;letter-spacing:.02em;-webkit-mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E&quot;);mask-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E&quot;);-webkit-mask-size:160px;mask-size:160px">VERIFIED<br>CREATOR</div><div style="position:absolute;inset:0;pointer-events:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);mix-blend-mode:multiply;opacity:0.15"></div></div><div style="padding:12px 14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:16px">STAMP</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">PROOF</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">A worn rubber-stamp mark for facts: payouts, verified, deadlines, slots left. It's the Everyman proof point. Use one per poster, ink or pink.</div></div></div><div style="border:3px solid #111;background:#fff;display:flex;flex-direction:column"><div style="position:relative;aspect-ratio:1;border-bottom:3px solid #111;overflow:hidden;background:#fff"><div style="position:absolute;left:17%;top:36%;font-family:'Archivo Black',sans-serif;font-size:clamp(24px,2.8vw,36px);line-height:.9">₹15 PER<br>POST.</div><svg viewBox="0 0 200 90" preserveAspectRatio="none" style="position:absolute;left:1%;top:27%;width:92%;height:40%;overflow:visible" aria-hidden="true"><path d="M18 52 C 10 18, 120 4, 178 26 C 204 38, 190 76, 120 82 C 60 88, 6 74, 14 44 C 20 26, 70 14, 110 14" fill="none" stroke="#FF3F86" stroke-width="5" stroke-linecap="round"/></svg><svg viewBox="0 0 120 120" style="position:absolute;right:8%;bottom:8%;width:26%;overflow:visible" aria-hidden="true"><path d="M10 14 C 40 10, 86 30, 96 92 M 74 76 L 97 96 L 112 68" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><div style="position:absolute;inset:0;pointer-events:none;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);mix-blend-mode:multiply;opacity:0.12"></div></div><div style="padding:12px 14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:16px">SCRIBBLE</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">JESTER NOTE</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">A marker circle, arrow or underline that points at the one thing that matters. Keep it to one mark, 5–6px, round caps, ink or pink.</div></div></div>
   </div>
 
   <!-- 05 PHOTOGRAPHY -->
@@ -505,11 +700,9 @@
     </div>
     <div style="padding:24px;display:flex;flex-direction:column;gap:14px">
       <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">NO PHOTO? GRAIN FALLBACK</div>
-      <div style="position:relative;aspect-ratio:4/3;background:#1A73F5;border:3px solid #111;overflow:hidden">
-        <div style="position:absolute;inset:0;opacity:.5;mix-blend-mode:multiply;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;)"></div>
-        <div style="position:absolute;left:14px;bottom:14px;background:#fff;border:3px solid #111;padding:6px 10px;font-family:'Space Mono',monospace;font-size:12px;font-weight:700">#STREETWEAR</div>
-      </div>
-      <div style="font-size:12px;line-height:1.5">When a job or profile has no photo, use a flat brand colour with film grain and a category tag. Never a grey placeholder or a generic stock image.</div>
+      <div style="position:relative;aspect-ratio:4/3;background:#1A73F5;border:3px solid #111;overflow:hidden"><div style="position:absolute;inset:0;opacity:.35;mix-blend-mode:overlay;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;)"></div><div style="position:absolute;left:-6px;top:10px;font-family:'Archivo Black',sans-serif;font-size:clamp(54px,6.4vw,92px);line-height:.84;color:#111;text-transform:uppercase;transform:rotate(-4deg);transform-origin:left top;white-space:nowrap">STREET<br>WEAR</div><img src="assets/logos/mark/kc-mark-color.svg" alt="" style="position:absolute;right:14px;bottom:12px;width:22%;transform:rotate(6deg);display:block"><div style="position:absolute;left:14px;bottom:14px;background:#fff;border:3px solid #111;padding:6px 10px;font-family:'Space Mono',monospace;font-size:12px;font-weight:700;box-shadow:4px 4px 0 #111">#STREETWEAR</div></div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px"><div style="position:relative;aspect-ratio:1/1;background:#FF3F86;border:3px solid #111;overflow:hidden"><div style="position:absolute;inset:0;opacity:.35;mix-blend-mode:overlay;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;)"></div><div style="position:absolute;left:-4px;top:4px;font-family:'Archivo Black',sans-serif;font-size:34px;line-height:.86;color:#111;text-transform:uppercase;transform:rotate(-4deg);transform-origin:left top">FOOD<br>DROP</div><div style="position:absolute;left:6px;bottom:6px;background:#fff;border:2px solid #111;padding:2px 5px;font-family:'Space Mono',monospace;font-size:9px;font-weight:700">#FOOD</div></div><div style="position:relative;aspect-ratio:1/1;background:#FFD21C;border:3px solid #111;overflow:hidden"><div style="position:absolute;inset:0;opacity:.35;mix-blend-mode:overlay;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;)"></div><div style="position:absolute;left:-4px;top:4px;font-family:'Archivo Black',sans-serif;font-size:34px;line-height:.86;color:#111;text-transform:uppercase;transform:rotate(-4deg);transform-origin:left top">TECH<br>TALK</div><div style="position:absolute;left:6px;bottom:6px;background:#fff;border:2px solid #111;padding:2px 5px;font-family:'Space Mono',monospace;font-size:9px;font-weight:700">#TECH</div></div><div style="position:relative;aspect-ratio:1/1;background:#00C875;border:3px solid #111;overflow:hidden"><div style="position:absolute;inset:0;opacity:.35;mix-blend-mode:overlay;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;)"></div><div style="position:absolute;left:-4px;top:4px;font-family:'Archivo Black',sans-serif;font-size:34px;line-height:.86;color:#111;text-transform:uppercase;transform:rotate(-4deg);transform-origin:left top">GYM<br>RAT</div><div style="position:absolute;left:6px;bottom:6px;background:#fff;border:2px solid #111;padding:2px 5px;font-family:'Space Mono',monospace;font-size:9px;font-weight:700">#FITNESS</div></div></div>
+      <div style="font-size:12px;line-height:1.5">When a job or profile has no photo, fill the frame with a full-strength brand colour, light grain (overlay, never multiply, so the colour stays loud), the category in oversized Archivo Black cropping off the edge, and a category tag. One colour per category. Never a grey placeholder or a generic stock image.</div>
     </div>
   </div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:24px 28px;border-bottom:2px solid #111">
@@ -517,6 +710,48 @@
     <div style="border:2px solid #111;background:#fff"><div style="aspect-ratio:4/3;border-bottom:2px solid #111;overflow:hidden;position:relative"><img src="assets/photos/kc-photo-product.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 78%;display:block"></div><div style="padding:12px"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;color:#00A862;margin-bottom:4px">✓ DO</div><div style="font-size:13px;font-weight:600">Show the process: phones, rigs, setups.</div></div></div>
     <div style="border:2px solid #111;background:#fff"><div style="aspect-ratio:4/3;border-bottom:2px solid #111;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#F4F4F0;padding:16px"><img src="assets/photos/kc-photo-vlogger.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:22px;box-shadow:0 14px 30px rgba(0,0,0,.35)"></div><div style="padding:12px"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;color:#FF3B30;margin-bottom:4px">✕ DON'T</div><div style="font-size:13px;font-weight:600">Round the corners or add soft drop shadows.</div></div></div>
     <div style="border:2px solid #111;background:#fff"><div style="aspect-ratio:4/3;border-bottom:2px solid #111;overflow:hidden;position:relative"><img src="assets/photos/kc-photo-food.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.7) saturate(.6) contrast(.85)"><div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,63,134,.55),rgba(26,115,245,.55))"></div></div><div style="padding:12px"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;color:#FF3B30;margin-bottom:4px">✕ DON'T</div><div style="font-size:13px;font-weight:600">Heavy filters or gradient overlays.</div></div></div>
+  </div>
+  <!-- character cutouts: torn paper -->
+  <div style="padding:16px 28px;border-bottom:2px solid #111;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;background:#111;color:#F4F4F0">
+    <div style="font-family:'Archivo Black',sans-serif;font-size:22px">CHARACTER CUTOUTS — TORN PAPER</div>
+    <div style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.08em">WEB · POSTERS · CREATIVES · MOTION · VIDEO</div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));border-bottom:2px solid #111">
+    <div style="padding:24px;border-right:2px solid #111;display:flex;flex-direction:column;gap:14px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">HERO · BLACK &amp; WHITE ON COLOUR</div>
+      <div style="position:relative;aspect-ratio:4/5;background:#FFD21C;border:3px solid #111;overflow:hidden">
+        <div style="position:absolute;left:-6%;top:6%;width:62%;aspect-ratio:1;background:url('assets/kc-halftone-ink.svg') left top/100% 100% no-repeat;opacity:.16;transform:scaleY(-1)"></div>
+        <div style="position:absolute;left:9%;top:16%;width:84%;height:62%;transform:rotate(-4deg);filter:drop-shadow(6px 6px 0 #111)">
+          <div style="position:absolute;inset:0;background:#fff;clip-path:polygon(0.0% 1.6%,3.2% 1.2%,5.2% 0.0%,7.6% 0.7%,10.7% 1.8%,12.2% 1.5%,14.6% 1.2%,16.1% 0.2%,19.1% 1.2%,22.4% 1.8%,24.0% 2.1%,26.6% 1.9%,28.8% 1.2%,31.2% 2.1%,33.1% 0.3%,35.6% 1.2%,37.6% 1.2%,40.0% 0.9%,41.6% 1.5%,44.2% 0.6%,46.0% 2.2%,49.3% 1.7%,51.4% 1.0%,54.3% 1.9%,56.7% 1.5%,59.5% 0.9%,62.2% 1.7%,65.4% 0.0%,68.1% 2.0%,70.1% 1.3%,72.4% 1.4%,75.0% 0.9%,77.8% 0.6%,80.2% 0.0%,83.3% 0.1%,85.6% 0.0%,87.1% 2.0%,90.0% 2.1%,92.7% 0.5%,94.5% 0.0%,98.0% 1.2%,98.4% 0.0%,99.9% 2.0%,99.7% 5.4%,99.0% 7.8%,98.0% 10.4%,98.8% 11.9%,98.3% 15.0%,98.6% 18.0%,99.7% 20.6%,98.0% 22.9%,99.7% 26.1%,100.0% 28.0%,99.4% 30.5%,99.8% 32.7%,99.5% 35.5%,97.9% 37.9%,98.6% 39.8%,98.4% 42.5%,98.7% 45.6%,98.9% 48.7%,99.2% 51.9%,97.9% 53.6%,98.9% 55.1%,98.3% 57.1%,99.3% 59.9%,98.5% 61.5%,98.5% 64.1%,99.1% 66.1%,99.2% 68.5%,97.9% 71.0%,99.7% 73.2%,98.3% 75.1%,100.0% 78.4%,99.5% 80.3%,97.9% 83.5%,98.4% 85.0%,98.5% 87.9%,99.2% 90.8%,98.8% 93.4%,98.7% 96.9%,98.8% 99.4%,100.0% 99.5%,97.3% 99.2%,94.6% 98.1%,92.5% 97.9%,89.2% 99.1%,86.0% 99.2%,82.6% 98.9%,80.3% 98.9%,78.8% 98.3%,77.2% 98.6%,73.8% 99.7%,71.9% 98.4%,68.5% 99.1%,66.0% 99.5%,63.8% 98.7%,60.9% 99.7%,59.1% 98.3%,56.2% 99.1%,53.7% 99.2%,50.5% 98.2%,48.9% 98.7%,46.8% 97.9%,43.7% 99.3%,41.8% 99.2%,38.6% 98.1%,36.4% 98.3%,33.6% 99.9%,30.1% 98.8%,27.1% 98.2%,25.3% 98.2%,23.4% 98.9%,20.7% 98.5%,18.4% 99.3%,16.4% 98.4%,13.6% 98.0%,10.4% 98.4%,7.8% 98.3%,6.2% 98.1%,3.0% 98.7%,0.7% 100.0%,1.2% 97.3%,0.3% 95.0%,1.8% 93.1%,1.7% 91.0%,1.9% 88.4%,1.0% 86.0%,1.4% 82.9%,0.7% 81.4%,1.7% 79.7%,2.0% 76.4%,2.1% 74.5%,1.7% 72.1%,1.1% 70.3%,1.7% 67.3%,0.5% 64.0%,1.8% 60.5%,1.1% 58.4%,1.8% 56.0%,2.0% 53.2%,2.1% 51.7%,0.4% 49.6%,0.8% 47.2%,1.8% 45.5%,2.1% 42.1%,1.3% 40.4%,2.1% 37.6%,0.8% 35.1%,1.1% 32.2%,0.8% 29.7%,1.8% 27.7%,2.1% 25.6%,0.7% 23.2%,1.9% 20.4%,0.9% 18.1%,0.8% 16.0%,1.7% 12.8%,0.7% 10.7%,0.3% 8.1%,1.1% 5.4%,1.1% 3.9%,0.2% 2.2%,1.9% 0.6%)"></div>
+          <img src="assets/photos/kc-photo-vlogger.jpg" alt="Creator vlogging, black and white torn-paper cutout" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% center;display:block;clip-path:polygon(4.0% 4.2%,6.6% 5.4%,9.1% 4.0%,11.7% 5.0%,14.2% 4.4%,17.3% 5.3%,19.4% 5.3%,22.6% 4.6%,24.1% 5.5%,27.6% 4.5%,30.3% 5.1%,31.8% 4.1%,33.5% 5.0%,35.4% 5.5%,37.9% 4.2%,41.1% 4.1%,43.8% 4.0%,46.7% 4.1%,48.7% 5.6%,52.2% 5.1%,55.1% 4.6%,57.1% 4.7%,58.7% 4.9%,61.0% 5.1%,63.3% 5.5%,66.5% 5.6%,68.4% 5.3%,70.8% 5.5%,73.1% 5.4%,75.9% 4.9%,77.9% 5.3%,80.1% 5.5%,83.1% 5.2%,85.1% 5.3%,86.7% 5.0%,88.6% 4.2%,91.0% 5.0%,93.9% 5.2%,94.8% 4.0%,95.1% 6.3%,94.5% 8.4%,95.4% 11.5%,95.1% 14.8%,94.9% 17.0%,94.7% 19.8%,95.1% 23.3%,95.1% 25.3%,95.3% 27.5%,94.7% 29.1%,95.2% 31.8%,95.6% 34.5%,94.5% 36.9%,95.8% 39.4%,95.0% 42.6%,94.7% 44.4%,95.2% 47.5%,95.2% 49.4%,95.0% 52.8%,94.8% 56.2%,95.7% 58.9%,94.5% 60.6%,95.2% 64.0%,95.2% 67.0%,95.7% 70.1%,95.0% 72.2%,94.6% 75.1%,95.8% 77.1%,95.6% 80.3%,94.7% 82.4%,94.5% 84.3%,95.8% 86.3%,95.0% 87.9%,95.8% 90.2%,95.6% 91.9%,94.5% 95.2%,96.0% 95.4%,93.3% 94.8%,91.8% 94.5%,88.4% 95.4%,85.0% 94.5%,82.2% 95.9%,79.3% 95.4%,75.8% 94.6%,73.2% 95.2%,69.9% 95.2%,67.0% 95.1%,63.7% 95.5%,60.8% 94.7%,57.5% 95.7%,54.5% 94.8%,51.8% 95.6%,49.5% 95.7%,46.8% 94.7%,44.1% 94.4%,40.8% 95.3%,38.5% 95.2%,35.9% 95.8%,32.7% 94.7%,29.7% 94.5%,27.0% 95.9%,25.0% 95.4%,22.5% 95.6%,19.2% 95.2%,17.7% 95.4%,14.8% 95.0%,13.0% 94.7%,10.1% 95.8%,6.9% 95.4%,4.0% 95.0%,5.0% 96.0%,5.2% 92.7%,4.3% 90.4%,5.2% 88.3%,5.1% 85.8%,4.7% 82.6%,4.7% 79.2%,4.2% 77.3%,4.9% 75.3%,4.4% 73.0%,4.6% 70.5%,5.5% 67.3%,5.4% 64.9%,5.2% 63.3%,4.7% 61.7%,4.6% 59.1%,5.5% 56.0%,4.1% 54.2%,5.1% 52.7%,5.1% 50.7%,4.4% 49.1%,4.4% 46.7%,5.0% 43.9%,4.6% 40.5%,4.1% 38.6%,5.6% 36.8%,4.7% 34.3%,4.7% 32.5%,4.6% 30.3%,4.4% 27.7%,4.3% 24.7%,5.3% 21.6%,5.4% 20.0%,5.2% 17.0%,4.4% 14.6%,4.4% 11.3%,5.2% 8.6%,5.4% 5.5%);filter:grayscale(1) contrast(1.45) brightness(1.05)">
+        </div>
+        <div style="position:absolute;left:7%;top:5%;font-family:'Archivo Black',sans-serif;font-size:clamp(22px,2.6vw,34px);line-height:.9;transform:rotate(-2deg)">ONE OF<br>US.</div>
+        <div style="position:absolute;right:6%;bottom:7%;background:#FF3F86;border:3px solid #111;box-shadow:4px 4px 0 #111;padding:8px 12px;font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1;transform:rotate(4deg)">JUST<br>LOUDER.</div>
+        <div style="position:absolute;left:6%;bottom:8%;background:#111;color:#FFD21C;padding:4px 8px;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.08em">@CREATOR // VLOGS</div>
+      </div>
+      <div style="font-size:12px;line-height:1.5">The default for characters. Black and white lets the brand colour do the shouting, and it makes mismatched creator photos look like one family.</div>
+    </div>
+    <div style="padding:24px;border-right:2px solid #111;display:flex;flex-direction:column;gap:14px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">COLLAGE · MIXED B&amp;W + COLOUR</div>
+      <div style="position:relative;aspect-ratio:4/5;background:#1A73F5;border:3px solid #111;overflow:hidden">
+        <div style="position:absolute;left:-8%;top:4%;width:70%;height:44%;transform:rotate(5deg);filter:drop-shadow(5px 5px 0 #111)">
+          <div style="position:absolute;inset:0;background:#fff;clip-path:polygon(0.0% 2.0%,3.4% 2.0%,5.1% 1.5%,8.0% 0.7%,10.2% 0.5%,12.9% 0.4%,14.7% 0.3%,17.0% 1.0%,20.5% 2.0%,23.0% 0.2%,25.1% 2.0%,26.6% 0.2%,28.8% 0.5%,32.1% 0.1%,34.7% 1.2%,36.2% 0.8%,38.0% 0.0%,41.5% 0.8%,43.4% 1.7%,46.5% 1.0%,49.8% 1.2%,52.9% 0.6%,56.3% 2.0%,58.1% 1.1%,61.1% 0.2%,63.6% 0.0%,67.0% 0.0%,70.1% 0.6%,73.4% 1.8%,75.8% 0.3%,79.2% 1.0%,81.6% 1.2%,83.8% 0.9%,85.6% 1.8%,87.7% 1.8%,89.8% 2.0%,92.7% 0.0%,95.2% 0.7%,97.9% 0.8%,99.8% 0.1%,99.5% 0.0%,98.6% 1.7%,98.2% 4.6%,98.9% 6.5%,99.3% 8.1%,98.8% 10.1%,98.3% 13.4%,98.4% 15.9%,98.7% 17.9%,99.7% 21.2%,97.9% 24.1%,98.6% 26.4%,98.2% 29.2%,97.9% 32.6%,97.9% 35.6%,98.6% 37.6%,98.6% 39.4%,99.5% 42.3%,97.8% 43.9%,98.0% 45.7%,99.5% 47.9%,98.3% 50.8%,97.9% 53.0%,98.8% 55.4%,98.2% 58.4%,98.4% 61.4%,99.9% 64.3%,99.3% 66.3%,98.2% 68.4%,98.4% 70.8%,99.6% 72.5%,99.9% 74.8%,98.0% 76.6%,99.5% 78.6%,97.9% 81.0%,98.4% 83.6%,97.9% 85.2%,98.2% 87.0%,100.0% 89.8%,98.1% 93.3%,98.8% 96.8%,98.9% 99.1%,100.0% 99.5%,96.9% 99.1%,94.9% 99.7%,92.3% 97.8%,90.8% 99.6%,89.0% 99.0%,87.1% 98.2%,85.2% 98.8%,83.3% 99.9%,80.8% 99.2%,78.0% 98.7%,74.7% 98.0%,71.8% 99.7%,69.3% 99.6%,67.7% 99.6%,65.1% 98.6%,63.4% 98.7%,61.2% 99.9%,57.8% 99.5%,55.8% 97.9%,53.5% 97.9%,50.6% 98.2%,48.5% 98.5%,45.7% 97.9%,43.3% 99.6%,40.8% 98.7%,38.1% 98.1%,36.1% 99.4%,32.7% 98.1%,29.7% 98.6%,27.0% 99.5%,24.6% 98.9%,22.3% 98.3%,20.6% 98.2%,17.4% 99.4%,14.0% 99.2%,12.4% 99.3%,9.4% 99.0%,6.9% 99.4%,4.5% 98.7%,2.4% 99.9%,2.0% 100.0%,1.9% 96.9%,0.9% 93.7%,0.0% 91.8%,0.3% 89.7%,1.8% 86.9%,1.4% 84.2%,0.6% 82.5%,1.6% 79.0%,1.9% 76.7%,1.7% 75.0%,0.7% 71.5%,0.9% 69.8%,0.8% 67.8%,0.3% 65.0%,1.7% 62.4%,2.0% 59.8%,1.8% 56.8%,0.9% 54.3%,1.7% 52.3%,0.9% 49.8%,2.2% 47.5%,0.3% 44.5%,0.3% 42.7%,0.4% 41.1%,1.4% 37.9%,0.1% 35.3%,0.9% 33.0%,0.9% 29.7%,2.0% 27.2%,1.1% 25.0%,1.2% 22.2%,1.2% 19.0%,0.4% 16.3%,2.1% 13.4%,2.1% 10.7%,0.9% 8.3%,0.7% 5.0%,2.1% 1.9%)"></div>
+          <img src="assets/photos/kc-photo-clan.jpg" alt="Friends together, black and white torn scrap" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;clip-path:polygon(4.0% 5.5%,5.8% 5.5%,9.3% 5.0%,11.0% 4.5%,13.2% 5.2%,15.2% 5.5%,17.3% 4.3%,20.7% 4.6%,24.0% 4.7%,25.6% 5.2%,28.3% 4.6%,30.2% 5.1%,32.8% 5.4%,35.9% 5.5%,38.5% 4.6%,41.3% 4.8%,44.7% 4.6%,47.7% 5.5%,50.5% 5.1%,53.7% 4.5%,55.5% 5.4%,58.1% 5.5%,61.5% 4.0%,64.0% 4.3%,66.8% 5.3%,68.9% 4.4%,71.6% 4.6%,74.3% 4.1%,76.7% 4.6%,79.2% 5.3%,82.7% 4.5%,85.1% 4.3%,88.4% 5.4%,91.0% 4.3%,92.6% 5.3%,94.5% 4.1%,95.5% 4.0%,95.0% 6.2%,95.9% 7.8%,95.5% 10.9%,95.4% 12.8%,95.7% 14.4%,94.7% 17.5%,94.9% 20.0%,95.9% 22.5%,94.4% 25.1%,95.9% 28.1%,95.5% 31.1%,95.1% 33.3%,95.7% 36.4%,94.5% 39.8%,95.6% 42.3%,94.9% 44.5%,95.8% 47.4%,94.5% 49.4%,95.5% 52.8%,95.1% 54.6%,94.8% 56.6%,95.3% 58.5%,95.9% 60.1%,95.5% 62.1%,94.6% 65.0%,94.5% 68.2%,94.9% 70.5%,95.1% 72.0%,95.6% 74.5%,95.3% 77.5%,95.2% 79.9%,95.3% 81.9%,95.5% 83.5%,94.8% 85.3%,94.6% 88.1%,95.7% 90.6%,96.0% 92.2%,95.1% 93.8%,95.6% 95.3%,96.0% 94.9%,94.0% 95.9%,92.3% 95.5%,89.0% 95.0%,87.5% 95.6%,84.7% 95.0%,81.6% 94.7%,79.0% 95.6%,75.8% 96.0%,73.9% 95.3%,72.1% 94.9%,69.6% 95.4%,66.5% 94.5%,64.6% 95.7%,61.3% 95.2%,59.1% 95.5%,57.2% 94.9%,55.6% 95.6%,53.6% 95.9%,50.2% 94.9%,47.6% 94.8%,44.9% 95.9%,41.8% 94.5%,38.4% 95.4%,35.3% 95.0%,33.6% 94.6%,31.8% 96.0%,28.4% 94.7%,26.1% 95.6%,23.1% 95.5%,19.6% 94.6%,16.7% 94.7%,13.6% 95.5%,11.4% 95.3%,9.5% 94.6%,6.1% 95.4%,4.6% 95.4%,4.2% 96.0%,5.0% 93.8%,4.3% 91.4%,5.0% 89.2%,4.1% 87.1%,5.5% 83.8%,5.5% 81.6%,4.0% 78.2%,5.2% 76.2%,4.6% 74.2%,5.4% 72.5%,5.0% 69.0%,4.1% 67.2%,4.0% 64.1%,4.5% 62.5%,5.3% 60.2%,4.1% 57.6%,5.4% 54.8%,5.0% 51.9%,4.4% 49.1%,5.6% 47.0%,5.1% 45.4%,4.9% 43.0%,4.1% 41.0%,4.4% 38.3%,5.3% 36.7%,4.6% 34.0%,4.6% 32.1%,4.5% 28.7%,4.2% 26.4%,4.3% 24.6%,4.2% 21.2%,4.8% 18.1%,4.9% 14.8%,4.1% 12.9%,4.2% 10.0%,4.8% 7.3%,4.5% 4.7%);filter:grayscale(1) contrast(1.4)">
+        </div>
+        <div style="position:absolute;right:-6%;top:34%;width:66%;height:40%;transform:rotate(-6deg);filter:drop-shadow(5px 5px 0 #111)">
+          <div style="position:absolute;inset:0;background:#fff;clip-path:polygon(0.0% 1.6%,2.6% 0.8%,5.3% 0.8%,6.9% 2.9%,10.1% 1.4%,12.1% 3.0%,14.5% 2.0%,17.0% 0.8%,18.8% 0.8%,22.0% 0.1%,25.0% 1.0%,26.6% 1.5%,29.3% 1.2%,30.9% 2.2%,33.3% 1.3%,36.6% 1.3%,39.9% 0.6%,43.0% 0.3%,46.4% 2.3%,48.1% 2.2%,50.0% 2.8%,52.4% 0.8%,54.5% 0.0%,56.7% 0.9%,59.4% 0.5%,62.7% 1.1%,66.1% 2.1%,69.6% 1.0%,71.4% 2.2%,74.8% 2.4%,77.5% 1.3%,79.4% 2.0%,82.0% 1.3%,83.7% 2.1%,87.1% 2.5%,90.2% 0.5%,92.0% 1.2%,95.1% 2.2%,96.7% 0.7%,98.3% 1.3%,97.7% 0.0%,100.0% 3.5%,98.9% 7.0%,99.4% 8.6%,98.2% 10.2%,99.3% 12.5%,97.3% 14.3%,98.9% 17.5%,97.6% 21.0%,99.8% 23.2%,99.1% 25.8%,99.6% 28.4%,97.4% 31.2%,99.6% 33.7%,98.4% 36.6%,97.1% 38.7%,99.7% 41.3%,99.5% 42.8%,97.1% 45.5%,99.2% 48.2%,99.2% 49.8%,98.9% 52.2%,98.8% 54.5%,97.1% 57.4%,98.9% 59.1%,98.5% 62.5%,99.4% 64.9%,99.2% 67.0%,99.2% 69.2%,98.8% 71.8%,98.4% 74.1%,99.6% 75.7%,98.9% 78.6%,98.2% 80.6%,98.1% 82.5%,98.8% 84.9%,98.9% 86.6%,98.0% 88.8%,97.9% 91.2%,99.0% 93.0%,97.7% 95.8%,98.4% 98.2%,99.8% 100.0%,100.0% 98.2%,96.8% 98.1%,94.8% 98.2%,92.0% 98.2%,89.8% 97.8%,87.7% 98.2%,85.7% 99.1%,83.3% 99.5%,81.0% 97.5%,79.2% 97.0%,75.8% 97.7%,72.3% 99.6%,68.9% 97.4%,67.0% 98.5%,63.8% 99.0%,61.3% 98.7%,59.1% 98.4%,57.5% 99.5%,55.4% 98.1%,53.8% 97.6%,50.9% 97.5%,47.6% 97.6%,45.0% 97.1%,42.0% 98.0%,39.9% 99.0%,37.3% 99.5%,33.9% 99.3%,31.8% 98.5%,28.5% 99.9%,25.5% 99.1%,23.6% 99.8%,20.4% 98.0%,17.4% 97.5%,14.3% 98.1%,12.7% 99.2%,9.5% 97.3%,7.5% 98.6%,4.9% 99.5%,2.5% 98.3%,1.0% 97.3%,2.3% 100.0%,2.8% 98.4%,2.5% 95.2%,1.1% 92.7%,0.9% 90.5%,0.5% 87.7%,1.9% 85.5%,2.3% 83.3%,1.3% 80.7%,2.5% 78.5%,0.8% 76.6%,1.7% 73.9%,1.8% 71.6%,0.4% 68.9%,0.0% 66.7%,0.5% 63.8%,0.2% 60.9%,0.2% 58.9%,2.6% 56.0%,0.4% 53.6%,2.6% 50.4%,2.4% 48.1%,1.4% 45.0%,2.3% 42.6%,1.0% 39.5%,1.8% 36.2%,1.4% 33.4%,2.4% 30.8%,3.0% 28.1%,1.6% 26.3%,2.4% 24.7%,2.3% 23.0%,2.9% 21.1%,2.3% 18.0%,1.0% 14.8%,2.7% 11.6%,1.8% 8.9%,1.6% 7.4%,1.3% 4.8%,1.5% 3.1%)"></div>
+          <img src="assets/photos/kc-photo-food.jpg" alt="Street food stall, full colour torn scrap" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;clip-path:polygon(5.0% 5.3%,7.8% 6.3%,9.8% 5.6%,13.1% 6.6%,15.0% 5.6%,17.7% 5.0%,21.1% 5.1%,23.5% 6.8%,26.3% 5.8%,28.4% 5.0%,30.0% 5.4%,33.0% 5.3%,36.2% 6.7%,38.8% 5.7%,40.5% 6.8%,44.0% 5.9%,45.9% 6.6%,48.9% 6.5%,51.1% 6.0%,53.1% 7.0%,55.7% 5.8%,57.9% 6.3%,59.7% 6.9%,62.9% 6.0%,65.5% 6.5%,67.3% 6.5%,69.5% 6.8%,71.5% 6.2%,73.4% 5.6%,75.8% 5.1%,78.0% 5.2%,81.1% 5.8%,82.7% 5.1%,85.0% 6.1%,86.7% 6.5%,88.3% 5.2%,90.6% 5.7%,93.9% 5.8%,95.0% 5.0%,93.1% 7.7%,94.6% 9.4%,94.9% 12.4%,95.0% 14.7%,93.5% 16.7%,94.9% 20.1%,94.6% 21.7%,94.3% 24.8%,93.7% 26.5%,94.5% 29.4%,94.5% 31.5%,93.1% 34.5%,94.7% 37.7%,93.3% 40.8%,94.0% 44.0%,95.0% 46.7%,94.5% 49.9%,93.9% 52.9%,94.1% 54.5%,94.7% 57.2%,93.8% 59.1%,93.3% 62.5%,93.9% 65.9%,93.0% 68.5%,93.0% 71.4%,94.7% 74.7%,93.7% 78.1%,93.2% 79.9%,93.9% 81.4%,93.9% 84.5%,94.5% 86.2%,94.0% 89.3%,93.1% 92.5%,95.0% 93.7%,93.5% 93.0%,90.2% 94.5%,88.1% 93.5%,85.9% 94.4%,83.4% 94.8%,81.5% 93.3%,79.6% 93.5%,77.9% 94.7%,76.2% 93.8%,73.6% 94.8%,70.8% 93.9%,69.2% 93.3%,67.1% 94.4%,65.1% 94.2%,61.9% 93.0%,59.5% 94.5%,57.4% 94.1%,55.5% 93.2%,53.7% 93.1%,51.5% 93.5%,48.0% 94.4%,44.6% 94.3%,41.5% 93.2%,39.5% 93.8%,37.0% 93.8%,34.7% 93.5%,33.1% 94.5%,31.2% 93.8%,27.9% 94.7%,24.8% 94.1%,21.8% 93.4%,19.1% 93.9%,16.2% 93.2%,13.1% 94.8%,10.8% 93.4%,7.8% 93.6%,5.9% 93.1%,5.5% 95.0%,6.3% 92.5%,6.0% 90.2%,6.5% 88.5%,6.6% 86.0%,5.3% 82.6%,6.5% 80.9%,6.6% 77.5%,5.5% 74.9%,6.2% 72.2%,5.0% 68.7%,5.8% 66.2%,5.2% 63.6%,5.2% 61.6%,6.1% 58.2%,5.8% 56.2%,5.8% 53.0%,6.7% 49.9%,6.2% 46.6%,5.2% 44.7%,6.0% 41.6%,6.5% 38.9%,5.6% 35.5%,6.9% 33.8%,5.2% 31.6%,6.3% 29.6%,5.5% 26.8%,5.7% 23.6%,5.6% 20.8%,6.5% 18.7%,6.6% 15.7%,5.9% 14.1%,5.3% 12.5%,6.6% 10.3%,5.0% 8.0%,6.0% 5.8%)">
+        </div>
+        <div style="position:absolute;left:6%;bottom:6%;background:#FFD21C;border:3px solid #111;box-shadow:4px 4px 0 #111;padding:8px 12px;font-family:'Archivo Black',sans-serif;font-size:clamp(16px,1.8vw,22px);line-height:.95;transform:rotate(-3deg)">THE CLAN<br>EATS FIRST.</div>
+      </div>
+      <div style="font-size:12px;line-height:1.5">People in black and white, the thing that matters (food, product, payout) in colour. One colour scrap per frame, so the eye knows where to land.</div>
+    </div>
+    <div style="display:flex;flex-direction:column">
+      <div style="padding:22px 24px;border-bottom:2px solid #111"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px">01 / THE CUT</div><div style="font-size:13px;line-height:1.5">Cut the person out cleanly, then give them a <b>white torn-paper edge</b>, 8–14px and uneven. Tear the background, never through a face or hands.</div></div>
+      <div style="padding:22px 24px;border-bottom:2px solid #111"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px">02 / THE TREATMENT</div><div style="font-size:13px;line-height:1.5"><b>B&amp;W</b>: 100% desaturated, contrast +40%, blacks crushed. A coarse halftone is optional. <b>Colour</b>: keep it true. Never tint a cutout pink or blue.</div></div>
+      <div style="padding:22px 24px;border-bottom:2px solid #111"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px">03 / THE STAGE</div><div style="font-size:13px;line-height:1.5">Always on a flat brand colour block, tilted ±2–6°, with a hard ink shadow behind the paper. Add a sticker or a mono tag, never a soft glow.</div></div>
+      <div style="padding:22px 24px;background:#FFD21C"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px">PHOTO OR CUTOUT?</div><div style="font-size:13px;line-height:1.5"><b>Photo</b> (true colour, framed) when you're documenting the work: case studies, job posts, proof. <b>Cutout</b> when a person is a character: hero banners, posters, thumbnails, reels. In motion, animate cutouts on 2s (stop-motion) and use the Paper Tear transition (09).</div></div>
+    </div>
   </div>
   <div style="padding:10px 28px;border-bottom:2px solid #111;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.06em;line-height:1.6">PHOTOS: UNSPLASH — LING HUA · AEJAZ MEMON · SUDHAKAR CHANDRA · JOYANTO JOY · NASIM KESHMIRI · SANKET MISHRA. REFERENCE IMAGERY ONLY; USE COMMISSIONED OR CREATOR-SUPPLIED PHOTOS IN CAMPAIGNS.</div>
 
@@ -581,7 +816,7 @@
       </div>
     </div>
     <div>
-      <div style="display:flex;align-items:center;gap:20px;padding:22px 28px;border-bottom:2px solid #111;flex-wrap:wrap">
+      <div id="s08" style="scroll-margin-top:60px;display:flex;align-items:center;gap:20px;padding:22px 28px;border-bottom:2px solid #111;flex-wrap:wrap">
         <div style="background:#FFD21C;border:2px solid #111;font-family:'Archivo Black',sans-serif;font-size:28px;padding:6px 14px">08</div>
         <div style="font-family:'Archivo Black',sans-serif;font-size:32px;line-height:1">BRAND VALUES</div>
       </div>
@@ -595,9 +830,178 @@
     </div>
   </div>
 
-  <!-- 09 DOWNLOADS -->
+  <!-- 09 MOTION -->
   <div id="s09" style="scroll-margin-top:60px;display:flex;align-items:center;gap:28px;padding:22px 28px;border-bottom:2px solid #111;flex-wrap:wrap">
     <div style="background:#FFD21C;border:2px solid #111;font-family:'Archivo Black',sans-serif;font-size:28px;padding:6px 14px">09</div>
+    <div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(26px,3.2vw,40px);line-height:1;text-transform:uppercase">MOTION</div>
+      <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;margin-top:4px">TRANSITIONS · SHOT TO SHOT</div>
+    </div>
+    <div style="flex:1"></div>
+    <div style="font-size:16px;font-weight:500;max-width:440px;border-left:2px solid #111;padding-left:24px">Every transition is a full-frame brand graphic that covers the cut and acts as a mask for the next shot. Nothing slides politely and nothing dissolves.</div>
+  </div>
+
+  <!-- principles -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));border-bottom:2px solid #111">
+    <div style="padding:20px 22px;border-right:2px solid #111;background:#FFD21C"><div style="font-family:'Archivo Black',sans-serif;font-size:17px;line-height:1.05">ON 2s</div><div style="font-size:12px;line-height:1.5;margin-top:6px">Graphics move in steps at 12fps, even inside a 25 or 30fps edit. A stepped feel is brutal. A silky one is corporate.</div></div>
+    <div style="padding:20px 22px;border-right:2px solid #111"><div style="font-family:'Archivo Black',sans-serif;font-size:17px;line-height:1.05">SNAP, DON'T GLIDE</div><div style="font-size:12px;line-height:1.5;margin-top:6px">Fast in, hard stop, one overshoot at most. No floaty ease-in-out.</div></div>
+    <div style="padding:20px 22px;border-right:2px solid #111"><div style="font-family:'Archivo Black',sans-serif;font-size:17px;line-height:1.05">THE GRAPHIC IS THE MASK</div><div style="font-size:12px;line-height:1.5;margin-top:6px">Dots, packages, letters, rays and paper reveal the next shot through themselves. Always 100% opaque.</div></div>
+    <div style="padding:20px 22px;border-right:2px solid #111"><div style="font-family:'Archivo Black',sans-serif;font-size:17px;line-height:1.05">PALETTE ONLY</div><div style="font-size:12px;line-height:1.5;margin-top:6px">Yellow, Pink, Blue, Green and Ink. No gradients, blur, glow or light leaks.</div></div>
+    <div style="padding:20px 22px;background:#111;color:#F4F4F0"><div style="font-family:'Archivo Black',sans-serif;font-size:17px;line-height:1.05;color:#FF3F86">LAND ON THE HIT</div><div style="font-size:12px;line-height:1.5;margin-top:6px">Every transition peaks on a beat or an SFX: pop, slap, stamp, rip.</div></div>
+  </div>
+
+  <div hidden aria-hidden="true"><img src="assets/photos/kc-photo-gimbal.jpg" alt="" data-shot="gimbal"><img src="assets/photos/kc-photo-clan.jpg" alt="" data-shot="clan"><img src="assets/photos/kc-photo-selfie.jpg" alt="" data-shot="selfie"><img src="assets/photos/kc-photo-vlogger.jpg" alt="" data-shot="vlogger"><img src="assets/photos/kc-photo-food.jpg" alt="" data-shot="food"><img src="assets/photos/kc-photo-product.jpg" alt="" data-shot="product"></div>
+  <!-- transition library -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px;padding:24px 28px;border-bottom:2px solid #111" class="kc-trs">
+    <div style="border:3px solid #111;background:#fff" class="kc-tr kc-tr-wide"><canvas data-tr="halftone" data-a="gimbal" data-b="clan" data-dur=".55" data-fps="24" style="width:100%;aspect-ratio:8/5;display:block;border-bottom:3px solid #111;background:#111"></canvas><div style="padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:19px">01 · HALFTONE MASK</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700;background:#FFD21C;border:2px solid #111;padding:2px 6px">SIGNATURE · 14–16F</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">Dots appear, swell and merge. Ink and pink dots run ahead, and the next shot shows through the dots until they close over the frame. Start it from a corner, from the subject or from the centre. <b>Use for:</b> section changes, hook → content, into the end card. Two or three per reel at most.</div></div></div>
+    <div style="border:3px solid #111;background:#fff" class="kc-tr"><canvas data-tr="bricks" data-a="selfie" data-b="gimbal" data-dur=".7" style="width:100%;aspect-ratio:4/5;display:block;border-bottom:3px solid #111;background:#111"></canvas><div style="padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:17px">02 · PACKAGE DROP</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">16–20F</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">The three packages of the mark slam down as MAKE. SHARE. GROW., stack up, then fall away. <b>Use for:</b> opens, closes, chapter titles.</div></div></div>
+    <div style="border:3px solid #111;background:#fff" class="kc-tr"><canvas data-tr="sticker" data-a="vlogger" data-b="food" data-dur=".35" style="width:100%;aspect-ratio:4/5;display:block;border-bottom:3px solid #111;background:#111"></canvas><div style="padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:17px">03 · STICKER SLAP</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">6–10F</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">The next shot arrives as a tilted sticker with a white die-cut edge and a hard shadow. It overshoots and fills the frame. <b>Use for:</b> reveals, punchlines, product drops.</div></div></div>
+    <div style="border:3px solid #111;background:#fff" class="kc-tr"><canvas data-tr="tear" data-a="clan" data-b="vlogger" data-dur=".55" style="width:100%;aspect-ratio:4/5;display:block;border-bottom:3px solid #111;background:#111"></canvas><div style="padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:17px">04 · PAPER TEAR</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">10–14F</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">The frame rips along a ragged white edge and the halves pull apart to show the next shot. It goes with the torn-paper cutouts (05). <b>Use for:</b> before/after, story turns.</div></div></div>
+    <div style="border:3px solid #111;background:#fff" class="kc-tr"><canvas data-tr="type" data-a="food" data-b="selfie" data-dur=".6" style="width:100%;aspect-ratio:4/5;display:block;border-bottom:3px solid #111;background:#111"></canvas><div style="padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:17px">05 · TYPE PUNCH</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">12–16F</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">A giant Archivo Black word, with the next shot inside the letters, zooms in until one letter swallows the frame. <b>Use for:</b> keywords, hook → content.</div></div></div>
+    <div style="border:3px solid #111;background:#fff" class="kc-tr"><canvas data-tr="grid" data-a="product" data-b="clan" data-dur=".55" style="width:100%;aspect-ratio:4/5;display:block;border-bottom:3px solid #111;background:#111"></canvas><div style="padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:17px">06 · GRID SNAP</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">10–14F</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">The frame breaks into the brand grid, and each cell flashes yellow, then flips to the next shot. <b>Use for:</b> lists, "3 tips", app screens, multi-clip edits.</div></div></div>
+    <div style="border:3px solid #111;background:#fff" class="kc-tr"><canvas data-tr="burst" data-a="gimbal" data-b="selfie" data-dur=".45" style="width:100%;aspect-ratio:4/5;display:block;border-bottom:3px solid #111;background:#111"></canvas><div style="padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:17px">07 · BURST</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">10–12F</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">The burst lines from the stacked logo turn into rays. Yellow and pink rays sweep ahead and the next shot fills the wedges. <b>Use for:</b> wins, payouts, "you got paid".</div></div></div>
+    <div style="border:3px solid #111;background:#fff" class="kc-tr"><canvas data-tr="misprint" data-a="vlogger" data-b="product" data-dur=".3" style="width:100%;aspect-ratio:4/5;display:block;border-bottom:3px solid #111;background:#111"></canvas><div style="padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:17px">08 · MISPRINT</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">6–8F</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">The colour plates slip out of register and the rows slice sideways. The cut happens mid-slip, then everything snaps back. It's a print glitch, not a digital one. <b>Use for:</b> "wait, what?" moments and energy shifts.</div></div></div>
+    <div style="border:3px solid #111;background:#fff" class="kc-tr"><canvas data-tr="flash" data-a="selfie" data-b="food" data-dur=".2" data-fps="30" style="width:100%;aspect-ratio:4/5;display:block;border-bottom:3px solid #111;background:#111"></canvas><div style="padding:14px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap"><div style="font-family:'Archivo Black',sans-serif;font-size:17px">09 · FLASH FRAME</div><div style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">4F</div></div><div style="font-size:12px;line-height:1.5;margin-top:6px">Two frames of Kreators Yellow, two of Clan Pink, then cut. It's the everyday quick cut. <b>Use for:</b> beat cuts and fast montages.</div></div></div>
+  </div>
+
+  <!-- budget + never -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));border-bottom:2px solid #111">
+    <div style="padding:24px 28px;border-right:2px solid #111">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:14px">TRANSITION BUDGET — 30s REEL</div>
+      <div style="display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:13px;line-height:1.4;align-items:center">
+        <div style="font-family:'Archivo Black',sans-serif;background:#FFD21C;border:2px solid #111;padding:2px 8px">1–3</div><div><b>Signature</b>: Halftone Mask, Package Drop or Burst at section changes. Never two in a row.</div>
+        <div style="font-family:'Archivo Black',sans-serif;background:#FF3F86;border:2px solid #111;padding:2px 8px">2–4</div><div><b>Accent</b>: Sticker Slap, Paper Tear, Type Punch or Grid Snap on reveals and keywords.</div>
+        <div style="font-family:'Archivo Black',sans-serif;background:#fff;border:2px solid #111;padding:2px 8px">ANY</div><div><b>Quick</b>: Flash Frame, Misprint or a plain hard cut on the beat. Hard cuts are always on-brand.</div>
+      </div>
+      <div style="font-size:12px;line-height:1.5;margin-top:14px">Frame counts are at 30fps (use ×0.83 at 25fps). Graphics are stepped at 12fps, except the Halftone Mask, which may run on 1s.</div>
+    </div>
+    <div style="padding:24px 28px;background:#111;color:#F4F4F0">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:14px;color:#FF3F86">✕ NEVER</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;font-size:13px;line-height:1.4">
+        <div>Cross-dissolves and fades</div><div>Soft slides and pushes</div><div>Zoom or motion blur</div><div>3D cubes and page curls</div><div>Light leaks and lens flares</div><div>Template "star wipes"</div><div>Semi-transparent overlays</div><div>Colours outside the palette</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10 INTERFACE -->
+  <style>
+  .kc-ui{font-family:'Archivo',sans-serif}
+  .kc-btn{font-family:'Archivo Black',sans-serif;font-size:14px;line-height:1;letter-spacing:.01em;min-height:44px;padding:0 18px;border:3px solid #111;background:#FFD21C;color:#111;box-shadow:4px 4px 0 #111;cursor:pointer;display:inline-flex;align-items:center;gap:8px;border-radius:0;transition:none}
+  .kc-btn.sec{background:#fff}
+  .kc-btn.del{background:#FF3B30}
+  .kc-btn:hover,.kc-btn.is-hover{box-shadow:6px 6px 0 #111;transform:translate(-2px,-2px)}
+  .kc-btn:active,.kc-btn.is-press{box-shadow:0 0 0 #111;transform:translate(4px,4px)}
+  .kc-btn:focus-visible,.kc-btn.is-focus{outline:3px solid #1A73F5;outline-offset:3px}
+  .kc-btn:disabled,.kc-btn.is-off{background:#E4E4DE;color:#6B6B66;border:3px dashed #9A9A94;box-shadow:none;transform:none;cursor:not-allowed}
+  .kc-lbl{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;display:block;margin-bottom:6px}
+  .kc-in{font-family:'Archivo',sans-serif;font-size:16px;min-height:44px;box-sizing:border-box;width:100%;padding:0 12px;border:2px solid #111;background:#fff;color:#111;border-radius:0}
+  .kc-in::placeholder{color:#6B6B66}
+  .kc-in:focus,.kc-in.is-focus{outline:3px solid #1A73F5;outline-offset:2px;border-width:3px;padding:0 11px}
+  .kc-in.is-err{border:3px solid #C4161C;padding:0 11px}
+  .kc-in:disabled{background:#E4E4DE;color:#6B6B66;border:2px dashed #9A9A94;cursor:not-allowed}
+  .kc-msg{font-size:13px;font-weight:600;margin-top:6px;display:flex;gap:6px;align-items:center}
+  .kc-dark .kc-btn{box-shadow:4px 4px 0 #F4F4F0}
+  .kc-dark .kc-btn.sec{background:#1E1E1C;color:#F4F4F0;border-color:#F4F4F0}
+  .kc-dark .kc-btn:hover{box-shadow:6px 6px 0 #F4F4F0}
+  .kc-dark .kc-in{background:#1E1E1C;color:#F4F4F0;border-color:#F4F4F0}
+  .kc-dark .kc-in::placeholder{color:#B8B8B0}
+  .kc-dark .kc-in.is-err{border-color:#FF3B30}
+  .kc-tok{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);border:2px solid #111;font-size:12px}
+  .kc-tok>div{padding:7px 9px;border-bottom:2px solid #111;display:flex;align-items:center;gap:6px;min-width:0;overflow-wrap:anywhere}
+  .kc-tok>div:nth-child(3n+1){border-right:2px solid #111;font-weight:700}
+  .kc-tok>div:nth-child(3n+2){border-right:2px solid #111}
+  .kc-tok>div:nth-last-child(-n+3){border-bottom:0}
+  .kc-tok i{width:14px;height:14px;border:2px solid #111;flex:none;display:inline-block}
+  .kc-tok code{font-family:'Space Mono',monospace;font-size:11px}
+  </style>
+  <div id="s10" style="scroll-margin-top:60px;display:flex;align-items:center;gap:28px;padding:22px 28px;border-bottom:2px solid #111;flex-wrap:wrap">
+    <div style="background:#FFD21C;border:2px solid #111;font-family:'Archivo Black',sans-serif;font-size:28px;padding:6px 14px">10</div>
+    <div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(26px,3.2vw,40px);line-height:1;text-transform:uppercase">INTERFACE</div>
+      <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;margin-top:4px">TOKENS · STATES · INPUTS · DARK MODE</div>
+    </div>
+    <div style="flex:1"></div>
+    <div style="font-size:16px;font-weight:500;max-width:440px;border-left:2px solid #111;padding-left:24px">The app is brutalism with the volume turned down: same ink lines and hard shadows, flat palette colours only, and every state you can see without guessing.</div>
+  </div>
+
+  <div class="kc-ui" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,560px),1fr));border-bottom:2px solid #111">
+    <!-- tokens -->
+    <div style="padding:24px 28px;border-right:2px solid #111;border-bottom:2px solid #111;display:flex;flex-direction:column;gap:12px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">UI COLOUR ROLES</div>
+      <div class="kc-tok">
+        <div style="background:#111;color:#fff">ROLE</div><div style="background:#111;color:#fff">LIGHT</div><div style="background:#111;color:#fff">DARK</div>
+        <div>Background</div><div><i style="background:#F4F4F0"></i><code>#F4F4F0</code></div><div><i style="background:#111"></i><code>#111111</code></div>
+        <div>Surface (cards, fields)</div><div><i style="background:#fff"></i><code>#FFFFFF</code></div><div><i style="background:#1E1E1C"></i><code>#1E1E1C</code></div>
+        <div>Text</div><div><i style="background:#111"></i><code>#111111</code></div><div><i style="background:#F4F4F0"></i><code>#F4F4F0</code></div>
+        <div>Muted text</div><div><i style="background:#4A4A46"></i><code>#4A4A46</code></div><div><i style="background:#B8B8B0"></i><code>#B8B8B0</code></div>
+        <div>Lines, borders</div><div><i style="background:#111"></i><code>#111111</code></div><div><i style="background:#F4F4F0"></i><code>#F4F4F0</code></div>
+        <div>Hard shadow</div><div><i style="background:#111"></i><code>4px 4px 0 #111</code></div><div><i style="background:#F4F4F0"></i><code>4px 4px 0 #F4F4F0</code></div>
+        <div>Primary action</div><div><i style="background:#FFD21C"></i><code>#FFD21C</code> ink text</div><div><i style="background:#FFD21C"></i><code>#FFD21C</code> ink text</div>
+        <div>Focus ring</div><div><i style="background:#1A73F5"></i><code>3px #1A73F5</code></div><div><i style="background:#1A73F5"></i><code>3px #1A73F5</code></div>
+        <div>Error / destructive fill</div><div><i style="background:#FF3B30"></i><code>#FF3B30</code> ink text</div><div><i style="background:#FF3B30"></i><code>#FF3B30</code> ink text</div>
+        <div>Error text, border</div><div><i style="background:#C4161C"></i><code>#C4161C</code></div><div><i style="background:#FF3B30"></i><code>#FF3B30</code></div>
+        <div>Success</div><div><i style="background:#00C875"></i><code>#00C875</code> ink text</div><div><i style="background:#00C875"></i><code>#00C875</code> ink text</div>
+        <div>Disabled fill / text</div><div><i style="background:#E4E4DE"></i><code>#E4E4DE / #6B6B66</code></div><div><i style="background:#2A2A28"></i><code>#2A2A28 / #8A8A84</code></div>
+      </div>
+      <div style="font-size:12px;line-height:1.5">Square corners everywhere (radius 0). Controls use 3px borders, layout rules 2px. Touch targets at least 44×44px. Body text 16px in Archivo; labels in Space Mono.</div>
+    </div>
+
+    <!-- buttons -->
+    <div style="padding:24px 28px;border-bottom:2px solid #111;display:flex;flex-direction:column;gap:16px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">BUTTONS — TRY THEM (HOVER, CLICK, TAB)</div>
+      <div style="display:flex;flex-wrap:wrap;gap:16px">
+        <button class="kc-btn" type="button">APPLY FOR GIG →</button>
+        <button class="kc-btn sec" type="button">SAVE FOR LATER</button>
+        <button class="kc-btn del" type="button">✕ DELETE POST</button>
+      </div>
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-top:6px">EVERY STATE</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:18px 14px;align-items:end">
+        <div><button class="kc-btn" type="button" tabindex="-1">DEFAULT</button><div style="font-size:11px;margin-top:10px;line-height:1.4">4px ink shadow</div></div>
+        <div><button class="kc-btn is-hover" type="button" tabindex="-1">HOVER</button><div style="font-size:11px;margin-top:10px;line-height:1.4">Lifts 2px, 6px shadow</div></div>
+        <div><button class="kc-btn is-press" type="button" tabindex="-1">PRESSED</button><div style="font-size:11px;margin-top:10px;line-height:1.4">Lands on its shadow</div></div>
+        <div><button class="kc-btn is-focus" type="button" tabindex="-1">FOCUS</button><div style="font-size:11px;margin-top:10px;line-height:1.4">3px blue ring, 3px gap</div></div>
+        <div><button class="kc-btn is-off" type="button" tabindex="-1" aria-disabled="true">DISABLED</button><div style="font-size:11px;margin-top:10px;line-height:1.4">Grey, dashed, no shadow</div></div>
+      </div>
+      <div style="font-size:12px;line-height:1.5;border-top:2px solid #111;padding-top:12px"><b>Focus</b> shows on keyboard focus (<code style="font-family:'Space Mono',monospace">:focus-visible</code>), never removed. Trust Blue passes 3:1 on Paper (4.0:1) and on ink (4.3:1), so one ring works in both modes. <b>Disabled</b> never relies on opacity alone: it loses its colour, its shadow and its solid border. If the reason isn't obvious, say why next to it ("Add a payout account first"). <b>Destructive</b> buttons say what they destroy, and deleting anything with money or work attached asks once to confirm.</div>
+    </div>
+
+    <!-- inputs -->
+    <div style="padding:24px 28px;border-right:2px solid #111;display:flex;flex-direction:column;gap:16px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em">INPUTS</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px">
+        <div><label class="kc-lbl" for="kc-in-1">INSTAGRAM HANDLE</label><input id="kc-in-1" class="kc-in" placeholder="@yourname"><div class="kc-msg" style="font-weight:400;color:#4A4A46">Default. Click to see focus.</div></div>
+        <div><label class="kc-lbl" for="kc-in-2">CITY</label><input id="kc-in-2" class="kc-in is-focus" value="Kochi" tabindex="-1"><div class="kc-msg" style="font-weight:400;color:#4A4A46">Focus: 3px border + blue ring.</div></div>
+        <div><label class="kc-lbl" for="kc-in-3">UPI ID</label><input id="kc-in-3" class="kc-in is-err" value="creator@" aria-invalid="true" aria-describedby="kc-err-3" tabindex="-1"><div class="kc-msg" id="kc-err-3" style="color:#C4161C">✕ Add the bank part, like name@okaxis.</div></div>
+        <div><label class="kc-lbl" for="kc-in-4" style="color:#6B6B66">PAYOUT AMOUNT</label><input id="kc-in-4" class="kc-in" value="₹15 per post" disabled><div class="kc-msg" style="font-weight:400;color:#6B6B66">Disabled: set by the brand.</div></div>
+      </div>
+      <div style="font-size:12px;line-height:1.5;border-top:2px solid #111;padding-top:12px">Labels sit above the field, always visible (placeholders are hints, not labels). Errors appear under the field in Alert Red Deep with a ✕ and a fix, not a scolding: say what to do. Validate on blur, not on every keystroke. Field text is 16px minimum so phones don't zoom.</div>
+    </div>
+
+    <!-- dark mode -->
+    <div class="kc-dark" style="padding:24px 28px;background:#111;color:#F4F4F0;display:flex;flex-direction:column;gap:16px">
+      <div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;color:#FFD21C">DARK MODE</div>
+      <div style="border:2px solid #F4F4F0;background:#1E1E1C;box-shadow:4px 4px 0 #FF3F86">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:2px solid #F4F4F0"><img src="assets/logos/wordmark/kc-wordmark-white.svg" alt="" style="width:120px;display:block"><span style="font-family:'Space Mono',monospace;font-size:10px;font-weight:700">JOBS · BRANDS · ☰</span></div>
+        <div style="padding:16px 14px;display:flex;flex-direction:column;gap:14px">
+          <div style="font-family:'Archivo Black',sans-serif;font-size:22px;line-height:1">NEW GIG: CAFÉ REEL</div>
+          <div style="font-size:14px;color:#B8B8B0">Post one reel, get paid ₹15. Deadline Fri 6 PM.</div>
+          <div><label class="kc-lbl" for="kc-in-5">YOUR REEL LINK</label><input id="kc-in-5" class="kc-in is-err" value="instagram.com/" aria-invalid="true" aria-describedby="kc-err-5"><div class="kc-msg" id="kc-err-5" style="color:#FF3B30">✕ Paste the full reel link.</div></div>
+          <div style="display:flex;gap:14px;flex-wrap:wrap"><button class="kc-btn" type="button">SUBMIT →</button><button class="kc-btn sec" type="button">LATER</button></div>
+        </div>
+      </div>
+      <ul style="font-size:12px;line-height:1.55;margin:0;padding-left:18px">
+        <li>Swap roles, not brand colours: Paper and Ink trade places; yellow, pink, blue, green and orange stay exactly the same, with ink text on them.</li>
+        <li>Lines and hard shadows turn Paper (#F4F4F0); a brand-colour shadow (pink, yellow) is fine for one hero card.</li>
+        <li>Error text and borders move to Alert Red (#FF3B30, 5.3:1 on ink).</li>
+        <li>Logos: use the -white files, or the colour -ondark files (white bursts).</li>
+        <li>Follow the system setting (<code style="font-family:'Space Mono',monospace">prefers-color-scheme</code>) and offer a manual switch.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 11 DOWNLOADS -->
+  <div id="s11" style="scroll-margin-top:60px;display:flex;align-items:center;gap:28px;padding:22px 28px;border-bottom:2px solid #111;flex-wrap:wrap">
+    <div style="background:#FFD21C;border:2px solid #111;font-family:'Archivo Black',sans-serif;font-size:28px;padding:6px 14px">11</div>
     <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(26px,3.2vw,40px);line-height:1;text-transform:uppercase">DOWNLOADS</div>
     <div style="font-size:16px;font-weight:500">Official files only. Never redraw the logo.</div>
   </div>
@@ -607,8 +1011,16 @@
     <a href="assets/logos/mark/png/kc-mark-color-2048w.png" download="" style="border:3px solid #111;background:#fff;text-decoration:none;color:#111;display:flex;flex-direction:column" class="hv3"><div style="height:110px;background:#1A73F5;border-bottom:3px solid #111;display:flex;align-items:center;justify-content:center;padding:10px"><img src="assets/logos/mark/kc-mark-color.svg" alt="" style="max-width:80%;max-height:90px;display:block"></div><div style="padding:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px"><div><div style="font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.15">BRAND MARK</div><div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px;line-height:1.3">Full colour · PNG</div></div><span style="font-family:'Archivo Black',sans-serif;font-size:18px">↓</span></div></a>
     <a href="assets/logos/stacked/png/kc-stacked-black-2048w.png" download="" style="border:3px solid #111;background:#fff;text-decoration:none;color:#111;display:flex;flex-direction:column" class="hv3"><div style="height:110px;background:#F4F4F0;border-bottom:3px solid #111;display:flex;align-items:center;justify-content:center;padding:10px"><img src="assets/logos/stacked/kc-stacked-black.svg" alt="" style="max-width:80%;max-height:90px;display:block"></div><div style="padding:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px"><div><div style="font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.15">MONOCHROME</div><div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px;line-height:1.3">Black · PNG</div></div><span style="font-family:'Archivo Black',sans-serif;font-size:18px">↓</span></div></a>
     <a href="assets/logos/stacked/png/kc-stacked-white-2048w.png" download="" style="border:3px solid #111;background:#fff;text-decoration:none;color:#111;display:flex;flex-direction:column" class="hv3"><div style="height:110px;background:#111;border-bottom:3px solid #111;display:flex;align-items:center;justify-content:center;padding:10px"><img src="assets/logos/stacked/kc-stacked-white.svg" alt="" style="max-width:80%;max-height:90px;display:block"></div><div style="padding:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px"><div><div style="font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.15">REVERSED</div><div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px;line-height:1.3">White · PNG</div></div><span style="font-family:'Archivo Black',sans-serif;font-size:18px">↓</span></div></a>
+    <a href="assets/logos/stacked/png/kc-stacked-color-ondark-2048w.png" download="" style="border:3px solid #111;background:#fff;text-decoration:none;color:#111;display:flex;flex-direction:column" class="hv3"><div style="height:110px;background:#111;border-bottom:3px solid #111;display:flex;align-items:center;justify-content:center;padding:10px"><img src="assets/logos/stacked/kc-stacked-color-ondark.svg" alt="" style="max-width:80%;max-height:90px;display:block"></div><div style="padding:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px"><div><div style="font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.15">STACKED ON DARK</div><div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px;line-height:1.3">Colour, white bursts · PNG</div></div><span style="font-family:'Archivo Black',sans-serif;font-size:18px">↓</span></div></a>
+    <a href="assets/logos/app-icon/png/kc-app-icon-maskable-512.png" download="" style="border:3px solid #111;background:#fff;text-decoration:none;color:#111;display:flex;flex-direction:column" class="hv3"><div style="height:110px;background:#F4F4F0;border-bottom:3px solid #111;display:flex;align-items:center;justify-content:center;padding:10px"><img src="assets/logos/app-icon/kc-app-icon-maskable.svg" alt="" style="max-width:80%;max-height:90px;display:block"></div><div style="padding:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px"><div><div style="font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.15">MASKABLE ICON</div><div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px;line-height:1.3">Android / PWA · 512 PNG</div></div><span style="font-family:'Archivo Black',sans-serif;font-size:18px">↓</span></div></a>
+    <a href="assets/logos/app-icon/kc-favicon.ico" download="" style="border:3px solid #111;background:#fff;text-decoration:none;color:#111;display:flex;flex-direction:column" class="hv3"><div style="height:110px;background:#FF8A00;border-bottom:3px solid #111;display:flex;align-items:center;justify-content:center;padding:10px"><img src="assets/logos/app-icon/png/kc-app-icon-32.png" alt="" style="max-width:80%;max-height:90px;display:block"></div><div style="padding:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px"><div><div style="font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.15">FAVICON</div><div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px;line-height:1.3">16 · 32 · 48 · ICO</div></div><span style="font-family:'Archivo Black',sans-serif;font-size:18px">↓</span></div></a>
     <a href="assets/kc-halftone-ink.svg" download="" style="border:3px solid #111;background:#fff;text-decoration:none;color:#111;display:flex;flex-direction:column" class="hv3"><div style="height:110px;background:#FFD21C url('assets/kc-halftone-ink.svg') left bottom/160px 160px no-repeat;border-bottom:3px solid #111"></div><div style="padding:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px"><div><div style="font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.15">HALFTONE DOTS</div><div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px;line-height:1.3">Ink · Pink · Yellow · SVG</div></div><span style="font-family:'Archivo Black',sans-serif;font-size:18px">↓</span></div></a>
-    <a href="https://fonts.google.com/share?selection.family=Archivo:wght@400;500;600;700|Archivo+Black|Space+Mono:wght@400;700" target="_blank" style="border:3px solid #111;background:#fff;text-decoration:none;color:#111;display:flex;flex-direction:column" class="hv3"><div style="height:110px;background:#00C875;border-bottom:3px solid #111;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:44px">Aa</div><div style="padding:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px"><div><div style="font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.15">TYPE KIT</div><div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px;line-height:1.3">Archivo · Space Mono · Google Fonts</div></div><span style="font-family:'Archivo Black',sans-serif;font-size:18px">↗</span></div></a>
+    <a href="https://fonts.google.com/share?selection.family=Archivo:wght@400;500;600;700|Archivo+Black|Space+Mono:wght@400;700" target="_blank" style="border:3px solid #111;background:#fff;text-decoration:none;color:#111;display:flex;flex-direction:column" class="hv3"><div style="height:110px;background:#00C875;border-bottom:3px solid #111;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:44px">Aa</div><div style="padding:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px"><div><div style="font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.15">TYPE KIT</div><div style="font-family:'Space Mono',monospace;font-size:10px;margin-top:6px;line-height:1.3">Archivo · Archivo Black · Space Mono · Google Fonts</div></div><span style="font-family:'Archivo Black',sans-serif;font-size:18px">↗</span></div></a>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));border-bottom:2px solid #111">
+    <div style="padding:22px 28px;border-right:2px solid #111;background:#fff"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px">SHIP IN THE APP</div><div style="font-size:13px;line-height:1.55">Logo SVGs (assets/logos/), app icons incl. maskable, kc-favicon.ico, halftone SVGs. Fonts from Google Fonts (Archivo, Archivo Black, Space Mono).</div></div>
+    <div style="padding:22px 28px;background:#111;color:#F4F4F0"><div style="font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:8px;color:#FF3B30">NEVER SHIP</div><div style="font-size:13px;line-height:1.55">assets/photos/ (Unsplash reference for this book only), assets/reference/ (AI-made internal concept image), and either Brand Guidelines HTML file (the self-contained one is ~7 MB). None of these belong in public/ or an app bundle.</div></div>
   </div>
 
   <!-- FOOTER -->
@@ -624,6 +1036,260 @@ function copyHex(b){
   b.textContent='COPIED \u2713';
   setTimeout(function(){b.textContent='COPY HEX';},1200);
 }
+</script>
+<script>
+/* Kreators Clan transition demos: each canvas loops A -> B -> A with its transition. */
+(function(){
+  var Y='#FFD21C',P='#FF3F86',BL='#1A73F5',G='#00C875',K='#111',W='#F4F4F0',FONT='"Archivo Black", "Arial Black", sans-serif';
+  var shots={};
+  document.querySelectorAll('img[data-shot]').forEach(function(i){shots[i.getAttribute('data-shot')]=i;});
+  function clamp(v){return v<0?0:v>1?1:v;}
+  function backOut(t){var s=1.9;t-=1;return t*t*((s+1)*t+s)+1;}
+  function easeIn(t){return t*t*t;}
+  function easeOut(t){return 1-Math.pow(1-t,3);}
+  function rnd(n){var x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x);}
+
+  function cover(ctx,img,w,h){
+    if(!img||!img.naturalWidth){ctx.fillStyle=K;ctx.fillRect(0,0,w,h);return;}
+    var s=Math.max(w/img.naturalWidth,h/img.naturalHeight),iw=img.naturalWidth*s,ih=img.naturalHeight*s;
+    ctx.drawImage(img,(w-iw)/2,(h-ih)/2,iw,ih);
+  }
+  function tag(ctx,txt,w,h,col){
+    var f=Math.max(10,Math.round(w*0.05)),bh=f*1.7;ctx.font=f+'px '+FONT;
+    var tw=ctx.measureText(txt).width+f,x=Math.round(w*0.05),y=Math.round(h-w*0.05-bh);
+    ctx.fillStyle=K;ctx.fillRect(x+3,y+3,tw,bh);ctx.fillStyle=col;ctx.fillRect(x,y,tw,bh);
+    ctx.lineWidth=2.5;ctx.strokeStyle=K;ctx.strokeRect(x,y,tw,bh);
+    ctx.fillStyle=K;ctx.textBaseline='middle';ctx.fillText(txt,x+f/2,y+bh/2+1);
+  }
+  function shotFn(ctx,name,label,col,w,h){return function(){cover(ctx,shots[name],w,h);tag(ctx,label,w,h,col);};}
+  function rect(ctx,x,y,w,h,fill,lw,sh){
+    if(sh){ctx.fillStyle=K;ctx.fillRect(x+sh,y+sh,w,h);}
+    ctx.fillStyle=fill;ctx.fillRect(x,y,w,h);if(lw){ctx.lineWidth=lw;ctx.strokeStyle=K;ctx.strokeRect(x,y,w,h);}
+  }
+
+  var T={
+    halftone:function(ctx,w,h,t,A,B){
+      A();
+      var n=13,c=w/n,rh=c*0.866,rows=Math.ceil(h/rh)+1,rmax=c*0.62,maxd=Math.hypot(w,h);
+      function layer(lead,fill,clip){
+        ctx.beginPath();
+        for(var i=0;i<=rows;i++)for(var j=-1;j<=n+1;j++){
+          var cx=j*c+(i%2?c/2:0),cy=i*rh;
+          var d=Math.hypot(cx,h-cy)/maxd;            /* sweep from bottom-left */
+          var p=clamp((t+lead-d*0.55)/0.45);
+          if(p<=0)continue;
+          var r=easeOut(p)*rmax;ctx.moveTo(cx+r,cy);ctx.arc(cx,cy,r,0,Math.PI*2);
+        }
+        if(clip){ctx.save();ctx.clip();B();ctx.restore();}else{ctx.fillStyle=fill;ctx.fill();}
+      }
+      layer(0.22,K);layer(0.11,P);layer(0,null,true);
+    },
+    bricks:function(ctx,w,h,t,A,B){
+      (t<0.5?A:B)();
+      var cols=[Y,P,BL],words=['MAKE.','SHARE.','GROW.'],bh=h/3;
+      for(var k=2;k>=0;k--){
+        var s=2-k,tin=clamp((t-s*0.07)/0.3),tout=clamp((t-0.56-s*0.06)/0.3);
+        if(tin<=0)continue;
+        var y,rot;
+        if(tout>0){y=k*bh+easeIn(tout)*(h+bh);rot=tout*(k%2?-6:6);}
+        else{y=-bh*1.2+(k*bh+bh*1.2)*backOut(tin);rot=(1-tin)*(k%2?5:-5);}
+        if(y>h+10)continue;
+        ctx.save();ctx.translate(w/2,y+bh/2);ctx.rotate(rot*Math.PI/180);
+        rect(ctx,-w/2-14,-bh/2,w+28,bh,cols[k],4,7);
+        var f=Math.round(bh*0.5);ctx.font=f+'px '+FONT;ctx.fillStyle=cols[k]===BL?'#fff':K;ctx.textBaseline='middle';
+        ctx.fillText(words[k],-w/2+w*0.08,4);
+        ctx.restore();
+      }
+    },
+    sticker:function(ctx,w,h,t,A,B){
+      if(t>=0.9){B();return;}
+      A();
+      var e=backOut(clamp(t/0.85)),sw=w*(0.25+e*1.55),sh=sw*h/w,rot=(1-e)*-12+2*e;
+      ctx.save();ctx.translate(w/2,h*0.52);ctx.rotate(rot*Math.PI/180);
+      ctx.fillStyle=K;ctx.fillRect(-sw/2+9,-sh/2+9,sw,sh);
+      ctx.fillStyle='#fff';ctx.fillRect(-sw/2,-sh/2,sw,sh);ctx.lineWidth=3;ctx.strokeStyle=K;ctx.strokeRect(-sw/2,-sh/2,sw,sh);
+      var m=Math.max(5,sw*0.04);ctx.beginPath();ctx.rect(-sw/2+m,-sh/2+m,sw-2*m,sh-2*m);ctx.clip();
+      ctx.translate(-w/2,-h*0.52);B();
+      ctx.restore();
+    },
+    tear:function(ctx,w,h,t,A,B){
+      B();
+      var e=easeIn(clamp((t-0.12)/0.88)),pre=clamp(t/0.12);
+      var pts=[],N=16;
+      for(var i=0;i<=N;i++){var x=-20+(w+40)*i/N;pts.push([x,h*0.5+(x-w/2)*0.18+(rnd(i)-0.5)*h*0.09]);}
+      function half(top,dy,rot,edge){
+        ctx.save();ctx.translate(w/2,h/2+dy);ctx.rotate(rot);ctx.translate(-w/2,-h/2);
+        ctx.beginPath();ctx.moveTo(-40,top?-40:h+40);
+        pts.forEach(function(p,i){ctx.lineTo(p[0],p[1]+(top?-1:1)*(edge?0:6+rnd(i+40)*8));});
+        ctx.lineTo(w+40,top?-40:h+40);ctx.closePath();
+        if(edge){ctx.fillStyle=K;ctx.save();ctx.translate(6,6);ctx.fill();ctx.restore();ctx.fillStyle='#fff';ctx.fill();}
+        else{ctx.clip();A();}
+        ctx.restore();
+      }
+      var shake=(1-pre)*0+pre*(rnd(Math.floor(t*12))-0.5)*4;
+      var dTop=-e*h*0.75+shake,dBot=e*h*0.75-shake;
+      half(true,dTop,-e*0.18,true);half(true,dTop,-e*0.18,false);
+      half(false,dBot,e*0.14,true);half(false,dBot,e*0.14,false);
+    },
+    type:function(ctx,w,h,t,A,B){
+      if(t>=0.86){B();return;}
+      A();
+      var word='CLAN';ctx.font='100px '+FONT;var fs=100*(w*0.86)/ctx.measureText(word).width;
+      ctx.font=fs+'px '+FONT;var tw=ctx.measureText(word).width,cw=ctx.measureText('C').width;
+      var ax=-tw/2+cw+fs*0.17;                     /* x inside the stem of the L; y=0 is mid cap-height */
+      var e=easeIn(clamp(t/0.86)),s=Math.pow(46,e),mix=clamp(e*2.2),bx=-tw/2,by=fs*0.36,sh=fs*0.045;
+      var o=this._oc||(this._oc=document.createElement('canvas'));
+      if(o.width!==ctx.canvas.width||o.height!==ctx.canvas.height){o.width=ctx.canvas.width;o.height=ctx.canvas.height;}
+      var oc=o.getContext('2d'),tr=ctx.getTransform();
+      function place(c){c.translate(w/2,h/2);c.scale(s,s);c.translate(-ax*mix,0);c.font=fs+'px '+FONT;c.textBaseline='alphabetic';}
+      ctx.save();place(ctx);ctx.fillStyle=K;ctx.fillText(word,bx+sh,by+sh);ctx.restore();
+      oc.setTransform(1,0,0,1,0,0);oc.clearRect(0,0,o.width,o.height);oc.setTransform(tr);
+      B(oc);
+      oc.globalCompositeOperation='destination-in';oc.save();place(oc);oc.fillStyle='#000';oc.fillText(word,bx,by);oc.restore();
+      oc.globalCompositeOperation='source-over';
+      ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(o,0,0);ctx.restore();
+      ctx.save();place(ctx);ctx.lineWidth=3/s;ctx.strokeStyle=P;ctx.strokeText(word,bx,by);ctx.restore();
+    },
+    grid:function(ctx,w,h,t,A,B){
+      A();
+      var cx=4,cy=5,cwid=w/cx,chei=h/cy,N=cx*cy;
+      for(var i=0;i<N;i++){
+        var ti=rnd(i+7)*0.62,x=(i%cx)*cwid,y=Math.floor(i/cx)*chei;
+        if(t<ti)continue;
+        ctx.save();ctx.beginPath();ctx.rect(x,y,cwid,chei);ctx.clip();
+        if(t<ti+0.12){ctx.fillStyle=(i%3===0)?P:Y;ctx.fillRect(x,y,cwid,chei);}else B();
+        ctx.restore();
+      }
+      if(t>0&&t<1){ctx.strokeStyle=K;ctx.lineWidth=3;ctx.beginPath();
+        for(var a=1;a<cx;a++){ctx.moveTo(a*cwid,0);ctx.lineTo(a*cwid,h);}
+        for(var b=1;b<cy;b++){ctx.moveTo(0,b*chei);ctx.lineTo(w,b*chei);}ctx.stroke();}
+    },
+    burst:function(ctx,w,h,t,A,B){
+      A();
+      var N=14,ox=w/2,oy=h*0.46,R=Math.hypot(w,h);
+      function layer(lead,fill,clip){
+        for(var k=0;k<N;k++){
+          var p=clamp((t+lead-(k%2)*0.1)/0.75);if(p<=0)continue;
+          var a=k*2*Math.PI/N-Math.PI/2,hw=easeOut(p)*Math.PI/N*1.02;
+          ctx.beginPath();ctx.moveTo(ox,oy);ctx.arc(ox,oy,R,a-hw,a+hw);ctx.closePath();
+          if(clip){ctx.save();ctx.clip();B();ctx.restore();}
+          else{ctx.fillStyle=typeof fill==='function'?fill(k):fill;ctx.fill();ctx.lineWidth=3;ctx.strokeStyle=K;ctx.stroke();}
+        }
+      }
+      layer(0.2,function(k){return k%2?P:Y;});layer(0,null,true);
+    },
+    misprint:function(ctx,w,h,t,A,B){
+      var m=Math.sin(Math.PI*t)*w*0.07,o=this._o||(this._o={}),cw=ctx.canvas.width,ch=ctx.canvas.height,tr=ctx.getTransform();
+      ['base','pk','bl'].forEach(function(k){if(!o[k]){o[k]=document.createElement('canvas');}if(o[k].width!==cw||o[k].height!==ch){o[k].width=cw;o[k].height=ch;}});
+      var bc=o.base.getContext('2d');bc.setTransform(tr);(t<0.5?A:B)(bc);
+      [['pk',P],['bl',BL]].forEach(function(pr){var c=o[pr[0]].getContext('2d');c.setTransform(1,0,0,1,0,0);c.globalCompositeOperation='source-over';c.drawImage(o.base,0,0);c.globalCompositeOperation='multiply';c.fillStyle=pr[1];c.fillRect(0,0,cw,ch);c.globalCompositeOperation='destination-in';c.drawImage(o.base,0,0);c.globalCompositeOperation='source-over';});
+      ctx.save();ctx.setTransform(1,0,0,1,0,0);
+      var d=m*(cw/w);ctx.fillStyle=W;ctx.fillRect(0,0,cw,ch);
+      var rows=9,rhh=ch/rows,step=Math.floor(t*12);
+      for(var r=0;r<rows;r++){
+        var sx=(rnd(r*13+step)-0.5)*d*1.6*(m>w*0.02?1:0);
+        ctx.save();ctx.beginPath();ctx.rect(0,r*rhh,cw,rhh+1);ctx.clip();
+        ctx.globalCompositeOperation='source-over';ctx.drawImage(o.base,sx-d*0.5,0);
+        ctx.globalCompositeOperation='multiply';ctx.globalAlpha=0.55;ctx.drawImage(o.pk,sx+d,0);ctx.globalAlpha=0.4;ctx.drawImage(o.bl,sx-d*0.3,d*0.5);
+        ctx.restore();
+      }
+      ctx.restore();
+    },
+    flash:function(ctx,w,h,t,A,B){
+      if(t<0.25)A();else if(t<0.5){ctx.fillStyle=Y;ctx.fillRect(0,0,w,h);}else if(t<0.75){ctx.fillStyle=P;ctx.fillRect(0,0,w,h);}else B();
+    }
+  };
+
+  var demos=[],reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('canvas[data-tr]').forEach(function(cv){
+    var d={cv:cv,ctx:cv.getContext('2d'),fn:T[cv.getAttribute('data-tr')],a:cv.getAttribute('data-a'),b:cv.getAttribute('data-b'),
+      dur:parseFloat(cv.getAttribute('data-dur')||'.5'),fps:parseFloat(cv.getAttribute('data-fps')||'12'),hold:0.9,vis:true,last:-1,w:0,h:0};
+    demos.push(d);
+  });
+  function size(d){
+    var r=d.cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+    d.w=r.width;d.h=r.height;d.cv.width=Math.round(r.width*dpr);d.cv.height=Math.round(r.height*dpr);
+    d.ctx.setTransform(dpr,0,0,dpr,0,0);d.last=-1;
+  }
+  function draw(d,phase){
+    var ctx=d.ctx,w=d.w,h=d.h;
+    function mk(name,label,col){return function(c){c=c||ctx;cover(c,shots[name],w,h);tag(c,label,w,h,col);};}
+    var A=mk(d.a,'SHOT A',Y),B=mk(d.b,'SHOT B',P),hd=d.hold,du=d.dur;
+    ctx.save();
+    if(phase<hd)A();
+    else if(phase<hd+du)d.fn.call(d.fn,ctx,w,h,(phase-hd)/du,A,B);
+    else if(phase<2*hd+du)B();
+    else d.fn.call(d.fn,ctx,w,h,(phase-2*hd-du)/du,B,A);
+    ctx.restore();
+  }
+  function tick(now){
+    demos.forEach(function(d){
+      if(!d.vis||!d.w)return;
+      var period=2*(d.hold+d.dur),ph=(now/1000)%period,q=Math.floor(ph*d.fps);
+      if(q===d.last)return;d.last=q;draw(d,q/d.fps);
+    });
+    requestAnimationFrame(tick);
+  }
+  function start(){
+    demos.forEach(size);
+    if(reduce){demos.forEach(function(d){draw(d,d.hold+d.dur*0.5);});return;}
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){demos.forEach(function(d){if(d.cv===e.target){d.vis=e.isIntersecting;d.last=-1;}});});});
+      demos.forEach(function(d){io.observe(d.cv);});
+    }
+    requestAnimationFrame(tick);
+  }
+  window.addEventListener('resize',function(){demos.forEach(size);if(reduce)demos.forEach(function(d){draw(d,d.hold+d.dur*0.5);});});
+  var imgs=Object.keys(shots).map(function(k){return shots[k];});
+  function ready(){return Promise.all(imgs.map(function(i){return i.complete&&i.naturalWidth?Promise.resolve():new Promise(function(r){i.addEventListener('load',r,{once:true});i.addEventListener('error',r,{once:true});});}));}
+  function go(){Promise.all([ready(),document.fonts?document.fonts.load('40px "Archivo Black"').catch(function(){}):Promise.resolve()]).then(start);}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script>
+<script>
+/* Kreators Clan print effects: halftone + riso plates rendered from the photos. */
+(function(){
+  var shots={};document.querySelectorAll('img[data-shot]').forEach(function(i){shots[i.getAttribute('data-shot')]=i;});
+  var cvs=[].slice.call(document.querySelectorAll('canvas[data-print]'));
+  if(!cvs.length)return;
+  var src=document.createElement('canvas'),sc=src.getContext('2d',{willReadFrequently:true});
+  function render(cv){
+    var img=shots[cv.getAttribute('data-shot-src')],r=cv.getBoundingClientRect();if(!r.width)return;
+    var dpr=Math.min(window.devicePixelRatio||1,2),w=r.width,h=r.height,ctx=cv.getContext('2d');
+    cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+    var mode=cv.getAttribute('data-print'),cell=Math.max(4,Math.round(w/(mode==='riso'?56:74)));
+    var cols=Math.ceil(w/cell)+1,rows=Math.ceil(h/cell)+1,fx=parseFloat(cv.getAttribute('data-fx')||'.5'),fy=parseFloat(cv.getAttribute('data-fy')||'.5');
+    if(!img||!img.naturalWidth){ctx.fillStyle='#111';ctx.fillRect(0,0,w,h);return;}
+    src.width=cols;src.height=rows;
+    var s=Math.max(cols/img.naturalWidth,rows/img.naturalHeight),iw=img.naturalWidth*s,ih=img.naturalHeight*s;
+    sc.drawImage(img,(cols-iw)*fx,(rows-ih)*fy,iw,ih);
+    var px;
+    try{px=sc.getImageData(0,0,cols,rows).data;}catch(e){ /* file:// taint: fall back to a plain greyscale photo */
+      ctx.filter='grayscale(1) contrast(1.6)';var s2=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+      ctx.drawImage(img,(w-img.naturalWidth*s2)*fx,(h-img.naturalHeight*s2)*fy,img.naturalWidth*s2,img.naturalHeight*s2);ctx.filter='none';return;}
+    function lum(x,y){var i=(y*cols+x)*4,l=(0.3*px[i]+0.59*px[i+1]+0.11*px[i+2])/255;l=Math.pow(l,0.7);l=(l-0.5)*1.35+0.6;return l<0?0:l>1?1:l;}
+    function plate(color,dx,dy,shift,rm){
+      ctx.fillStyle=color;ctx.beginPath();
+      for(var y=0;y<rows;y++)for(var x=0;x<cols;x++){
+        var d=Math.pow(1-Math.min(1,lum(x,y)+shift),0.85),rad=d*cell*rm;if(rad<0.35)continue;
+        var cx=x*cell+cell/2+dx+(y%2?cell/2:0),cy=y*cell+cell/2+dy;ctx.moveTo(cx+rad,cy);ctx.arc(cx,cy,rad,0,Math.PI*2);
+      }
+      ctx.fill();
+    }
+    if(mode==='riso'){
+      ctx.fillStyle='#F4F4F0';ctx.fillRect(0,0,w,h);ctx.globalCompositeOperation='multiply';
+      plate('#FF3F86',0,0,-0.08,0.72);plate('#1A73F5',cell*0.9,cell*0.6,0.12,0.66);
+      ctx.globalCompositeOperation='source-over';
+    }else{
+      ctx.fillStyle=cv.getAttribute('data-bg')||'#fff';ctx.fillRect(0,0,w,h);plate('#111',0,0,0,0.74);
+    }
+  }
+  function all(){cvs.forEach(render);}
+  var imgs=Object.keys(shots).map(function(k){return shots[k];});
+  function go(){Promise.all(imgs.map(function(i){return i.complete&&i.naturalWidth?0:new Promise(function(r){i.addEventListener('load',r,{once:true});i.addEventListener('error',r,{once:true});});})).then(all);}
+  var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(all,150);});
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
 </script>
 </body>
 </html>
