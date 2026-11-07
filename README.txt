@@ -98,8 +98,9 @@ SHIPPING IN AN APP
          them out of public/ and app bundles.
 
 TYPE
-  Logo     Custom condensed lettering, outlined in the logo files. Not a
-           font: never retype the logo.
+  Logo     Luckiest Guy (Astigmatic), stretched tall and condensed, outlined
+           in the logo files. Logo only: never type the logo out, never
+           use it for headlines or copy.
   Display  Archivo Black
   Body     Archivo (400–700)
   Utility  Space Mono (400/700)
