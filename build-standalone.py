@@ -4,7 +4,7 @@
     python3 build-standalone.py
 
 Reads  "Kreators Clan Brand Guidelines (Pure HTML).html"  (edit this one)
-Writes "Kreators Clan Brand Guidelines.html"              (share this one)
+Writes "index.html"                                          (share this one)
 
 Every file under assets/ is embedded once. Images and download links are
 swapped in by a small script at load time, so an image used ten times is
@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "Kreators Clan Brand Guidelines (Pure HTML).html"
-OUT = ROOT / "Kreators Clan Brand Guidelines.html"
+OUT = ROOT / "index.html"
 
 ATTR = re.compile(r'\b(src|href)="(assets/[^"]+)"')
 CSS_URL = re.compile(r"url\('(assets/[^']+)'\)")

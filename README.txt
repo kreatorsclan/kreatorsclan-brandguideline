@@ -1,6 +1,6 @@
 KREATORS CLAN — BRAND KIT v1.0 / 2026
 
-Open "Kreators Clan Brand Guidelines.html" in any browser (works offline,
+Open "index.html" in any browser (works offline,
 single self-contained file).
 
 EDITING
