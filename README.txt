@@ -7,6 +7,14 @@ EDITING
   Edit "Kreators Clan Brand Guidelines (Pure HTML).html" (links to assets/),
   then rebuild the self-contained copy:  python3 build-standalone.py
 
+CLIENT PRESENTATION
+  "Kreators Clan Brand Presentation.pdf"  23 landscape 16:9 slides of the
+  brand book, for presenting to clients. Rebuild after editing the slides
+  (presentation/deck.html) or the guidelines:
+      python3 presentation/build-presentation.py
+  The slides pull panels from the Pure HTML guidelines by line number
+  ({{L start-end}} in deck.html), so check them if the guidelines change.
+
 ASSETS (assets/)
   kc-halftone-ink.svg    Halftone dot accent (also -pink, -yellow).
                          Occasional, never default. Static work: subtle,
